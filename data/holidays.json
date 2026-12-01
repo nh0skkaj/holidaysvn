@@ -1,91 +1,406 @@
 {
-  "updated_at": "2026-11-01 14:20:35 GMT+7",
+  "updated_at": "2026-12-02 00:15:24 GMT+7",
   "title": "\"nghỉ LỄ OR \"ĐƯỢC NGHỈ KHÔNG ĐI LÀM\" OR \"Bộ Nội vụ\" nghỉ\" - Google Tin tức",
   "total": 100,
   "items": [
     {
-      "title": "Lịch nghỉ lễ cuối cùng trong năm 2026 - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRTQ0dFF6WkRMTUE3YzNSOVdDRUFCendyOFhfbDFYd3VZWmpoekhNVnVBYW5wMHZXdE5IcTU3d2tERWFzZmJVTUVoaHFySFdHV0lRUExiUGRvWi16d0RnYUZwcWhRdHc4SHhKSlZISE56NEFDS0IyR3ZJRjhLcXFuRHJn?oc=5",
-      "pubDate": "Sat, 31 Oct 2026 08:39:34 GMT",
-      "source": "Laodong.vn",
-      "sourceUrl": "https://laodong.vn"
-    },
-    {
-      "title": "Tháng 11 bắt đầu: Tháng này lần đầu có ngày nghỉ lễ đặc biệt, hưởng nguyên lương - Báo Thanh Niên",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdWgtazFUa2lDR0xTakhvWlEyNFRoemVoVmdNSVA3UkNoTmx6YnBRTlV3X3ZDR3VqYWxWd3AtLVNEckVGbEs2VU1Ea3VJc0V6QXI2WlZUR08tTkNNczFMOVNHRmVaRHY1NE9fMnZ1YTRXR3hpTVN0ZWg2eGpRdndoRE9uUWc0RXZlZHJoeHhkZGtHc19tcWFQOVVlcVFTbmlBV2gwSFJYSzVSV00xUXVIN2FqU0Nzb1pvZS0xSVVFaw?oc=5",
-      "pubDate": "Sat, 31 Oct 2026 22:00:00 GMT",
-      "source": "Báo Thanh Niên",
-      "sourceUrl": "https://thanhnien.vn"
-    },
-    {
-      "title": "Lý do một số doanh nghiệp nghỉ lễ văn hóa 4 ngày - Báo Tiền Phong",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVdsY3h3RndibUpQMm1QcVBpcDBUQlJpQ0w1WG4zNjdDblBRaFlFRXk0U3d4bmdoeUpVelQwMm95V3lhMTlXVDBRaTA3NE9NNk9zVUNoWUxUbnIyc1hYT2oyLU9SOHhxQ3NRVmt0b21kaWJhSWZsbER3YXhjYmROMmFsWDNGSzI2WkU1R0NR?oc=5",
-      "pubDate": "Sat, 31 Oct 2026 22:33:00 GMT",
-      "source": "Báo Tiền Phong",
-      "sourceUrl": "https://tienphong.vn"
-    },
-    {
-      "title": "Những lao động được nghỉ 4 ngày liên tiếp dịp Ngày Văn hóa Việt Nam 2026 - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS2R2RkhDaHlIWUo3X0lVSmh3WTdhQVBWMHlJUkxrTkl2SjdqVWxTaGFBaWlETkctN3VTaVIwYWtzMk16NE9ZMzRkTjZJalBVdUJtVTViWGUxbnRiQVBQNjJIdnZWeFRjRXA3OFN6eU92OHIwVFAyaWI3OW04U0dNVW1uRFRSNlhDeFhhbVF3c2FUR3BUN2hOekFBcUQwbVZJLTBvWlRoV29qZnRYVjJEaDJZMk01bHNBa2lMYWNqVV96bEU2d3UtVUd6T0d1LVE?oc=5",
-      "pubDate": "Fri, 30 Oct 2026 03:53:28 GMT",
-      "source": "Báo Dân trí",
-      "sourceUrl": "https://dantri.com.vn"
-    },
-    {
-      "title": "LỊCH NGHỈ TẾT NGUYÊN ĐÁN ĐINH MÙI, NGHỈ LỄ QUỐC KHÁNH 2027 - xaydungchinhsach.chinhphu.vn",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblJuMHdGQWt5Z3FPWUk1Q2ZzWVdwS25iQmlNeGRTR193aXNNZ1VOeE5HLTBKZVY0U0NZampLdWhtcDlpYWhYOW1uMTBCNUdobnNTNFNiRXpVZWNIekFyZFdfWkpfaGRmZE53VTluX1F6YWo2RlZHRzJTOXNLQ2VMTWtsR3E5SVFuTVVvZVZwMUpKLXlWTVFpR2RQUnMtVktsQ2FFb2FaNlRndzI1V2JHWWdOOW85TkU?oc=5",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "title": "LỊCH NGHỈ TẾT DƯƠNG LỊCH, TẾT NGUYÊN ĐÁN; LỊCH NGHỈ LỄ năm 2027 - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkxnVWlUT2xsencxbFVoa1RwcXZDbWFYanB3RjBwR1M2TU9wTGFmYXJjX0dZNk13S3NYUjdUdUhfWTJXN1BIanZIdGtPWUF1TGdOWmF3eGFqVGVjSENydVVoT21mOGxVN1VWOFpxYzhpRV84SGxjdkFNUDQ3ZkZudU9KWFV6YnFUelBCM085TQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 15:15:47 GMT",
       "source": "xaydungchinhsach.chinhphu.vn",
       "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
     },
     {
-      "title": "Nhiều công ty cho nghỉ lễ 4 ngày liên tiếp dịp Ngày Văn hóa Việt Nam 2026 - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOURqN0YzX2VXZy1LMkNDbHhyZEF0eVZzU2dQMm1KSWxDak9NMmp3REVyUzZCVFp3WFg5Q1poR0dZTEhySmVUVmM1T3lkRU1zSjdsay1SWm51bWFQVGpBaVpmcjM0MjZCcmVNLW1fZ1hTMHdqRFczV193cnNpZkUxS0R5TXEtMmRxejF0ODd6WXV5OWJNZV9Ddzl4cXU0ZWZ3c0lvekhCdkFHUW9XbV96cXBEc196Zw?oc=5",
-      "pubDate": "Fri, 30 Oct 2026 07:37:00 GMT",
+      "title": "Lịch nghỉ Tết Dương lịch 2027: Người lao động nghỉ mấy ngày? - Báo Tin tức và Dân tộc - TTXVN",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnRVUXVuSmJZd091VjV3QnF6M2lnRkpmQkR3Q3BFYU1BWGVhZ2FmU2JoNXN0bUxuTUlzb1BXRjBlNU9KRjdGMl85X0Z3N1FiaUhGWkRQODZmQlp2S3RieURvQS1YZEk1ZnpPcnZ5RC0tOGNTZ1dQLXpzRFNWdnQzVkIzSEQ5UmE5QUpSSVhkQ21JZGNxbHFzblB4ZDA?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:36:06 GMT",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "sourceUrl": "https://baotintuc.vn"
+    },
+    {
+      "title": "Đi làm ngày nghỉ lễ người lao động được trả lương như thế nào? - Tuổi Trẻ",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMUg1Z3QxYjk5QjZwUF9DT0RBeVdqeC1QMzlRTXM5WUo4N1FjZkhFLURpQU9WRWRwOWVYVFpPNDh2UkVLdU1tUTUyZlJzNjkwMndESDd1Nm0zSUxSQXlyX1FNclFOaWIxc0hmdDd0cU4tNUVLM2hVOExTTkdORGJfMFhRNWxGOW1odGlveEM1NlNGY3cxb2o0clRJS3RWNWpVSDNhZjF3?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 06:09:00 GMT",
       "source": "Tuổi Trẻ",
       "sourceUrl": "https://tuoitre.vn"
     },
     {
-      "title": "Quốc hội xem xét bổ sung ngày nghỉ lễ trong luật - VnExpress",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaTIyMjM0blpkOVpDYTBRTHZOYXpBVFdDMG5EQVNvQjdRaXFybVZ3aEdVN1o2dmdoaU1tWlpSbkEzczNGRm45ZUZkV3hUTVlhZkFRV2RYQ0VDNGIzb19UM3REcVFRdjdxSGZJTmE4dVk5eXB5UE9QUjRmbmR5bnAxcXoySzVTdDZDbEVN?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "title": "Chi tiết lịch nghỉ Tết Dương lịch 2027 với công chức, người lao động - Báo Dân trí",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmQ1bE93X0FfQzNzUjhHZlNoOHJwczJoVXItWC14bXVuemc1aV83N2JleHFjRnNJc0JxMmRQZmhDV0pISzBNMngwQVFOMGZtWnE3SjJnYWhQbHFXSlNEV1VCZ1RBSng1bVZua0FiTXQ5NXpQQl9nTE41aXBfMXE1VjRIalQ2MEhHYXhYMDNzamRvVzQzNG9kYnY5bGpLbkhwNnMxbTNzZXNnQjdYUVNIQjVXcTZBb0xiUEE?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:01:00 GMT",
+      "source": "Báo Dân trí",
+      "sourceUrl": "https://dantri.com.vn"
+    },
+    {
+      "title": "Lịch nghỉ Tết Dương lịch 2027, quy định thưởng và tiền lương làm thêm dịp lễ - Thuonghieucongluan.com.vn",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWmUxVGwyYm5YREZEZ2J0dldqbm84dkFzd2RIZWdGX1I4NlFSMnhYWS1sanRkT3ZnQzB4Q1hRX0lpRGRHZVdwVlY0VTZsSVU1aENpdEU0dU4tblNZRGN3SnRwbFNTZld0dEhSTzQ1WVYxYkZwQlVhOUNOQVE5cFJ5bDlqbDVqenNkbGs0M0F3SnpHTF9ZcDctbmx0RzYxRzRaQllOaUExZWlyUFlFRmZSQ28tVzlvNENwVDhyc3RkRQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 01:58:00 GMT",
+      "source": "Thuonghieucongluan.com.vn",
+      "sourceUrl": "https://thuonghieucongluan.com.vn"
+    },
+    {
+      "title": "Tết Dương lịch 2027 nghỉ 3 ngày, làm thêm hưởng lương ít nhất 400% - Tin nhanh chứng khoán",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTdPMUR2b3otQWRXNXVxX3p4QzRJUFpvTjdqSkM5MUI0Y0QyN1k4M1U1VWprMDVsMFcwTHJZOEc5QkZ3MDJGRkZJQnpDWWRCTUhrenVudnlJWmx4eWs1U0hnby1CYXM0WEZYOWJXMkRVOXNCUXVWR2RxbXFVNXpfcU5SUHlibEVMeDlQMnBsN2xlamJpRFQxbV9oRGdLeGdqbElDRDdGb05lZGZrbW94M0dsZmrSAbABQVVfeXFMUDF1aExQVTR6UlZUcEozMU4wc0JhQnozTzFvMk1vZ0dYeW9FWjBWc2ZhaktOMnlhRmZETFJ2Tk9mczZIS3BWSEtWM1RQcjVNMjhnckZxMGY5cHVfU2p2Z3gxTXpCdEJKRktMU0d2RkN6OUMwZlpqTGxueGNjTDkyZEpicVlvOEJjbFFRUTJMTUFuek11S3BWNmhyVHBLZm1vR1AxZU1rNzhUcWVYRTQ2Nm4?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 07:18:16 GMT",
+      "source": "Tin nhanh chứng khoán",
+      "sourceUrl": "https://www.tinnhanhchungkhoan.vn"
+    },
+    {
+      "title": "​Bộ Chính trị thống nhất chủ trương nghỉ lễ hưởng nguyên lương Ngày 27/7 từ năm 2027 - LuatVietnam",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSmJENHVsREVacHZ4TmVCWkEyeVFxcGRLNlFwWkNwQVZOWDNXc05DU1R3NGZrd1JCaUN4dDBsTk5aOGFKcDN6ZjBEWXBmVlFyYm42YXVMUThUT01ndTNqUkVuQXBFR0t5ZDhRZ2FZREFBN29WQkJzV2toWDE3T3o4dDJWUGdvLU02b1hCTVF1VFQ4SFBqZGpHR1hlS0NtUTZtQllNYXgxS0RpbGoyQ0gweDNaMGFmZk1MM0pZbWZpMC1RbW9HcDQySV9oTWpDNDNqNnlqVGFzbWFpbzJTVVJR?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 03:33:18 GMT",
+      "source": "LuatVietnam",
+      "sourceUrl": "https://luatvietnam.vn"
+    },
+    {
+      "title": "Lịch nghỉ và lương làm thêm dịp Tết Dương lịch 2027 - Tạp chí điện tử Nhân lực Nhân tài Việt",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2dwUVUtRXZ0TUY5ckdjUEZmdHphZnVxV2txM3E1QW9oNTZFSTJPYzRTNTVFWHRWemJFZzh6S2VJM0ZhTEdrRWJpT2ZhUlFtandzamhvT3hWa1RsUE5wVUhRdVQ1OGJ1bTBnVV9ISnpTRmNwWEprcWE2Y1FRS1BfTHlJc05oM2RQZjFGRjBnbS0?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 04:14:46 GMT",
+      "source": "Tạp chí điện tử Nhân lực Nhân tài Việt",
+      "sourceUrl": "https://nguonluc.com.vn"
+    },
+    {
+      "title": "Lịch nghỉ Tết Dương lịch 2027: Người lao động được nghỉ 3 ngày liên tiếp? - Tạp chí Doanh nghiệp và Hội nhập",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0hWalQ4X1RTcFlUM1pEbHgxQkFHTG5EMXdVaWwwZ3FHaFlVdDRwM2xRV2F3LWtrT3JCRlFwTGkzU3FkUl8xU21YWFNBdWQ3Q2V5UnBQRE9KT3BTU213MDZQcnlwY3NuZEdMUVdMNXNUWnFaYnVwWHo0TWo3NC00ZnZ1blp4bUZobnJGZDBGdXdWOW9qWWpIQ3lTNl9nZTU0a2JpSVI2NGlXMDBDeWJQaWw2bw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:08:00 GMT",
+      "source": "Tạp chí Doanh nghiệp và Hội nhập",
+      "sourceUrl": "https://doanhnghiephoinhap.vn"
+    },
+    {
+      "title": "Dịp Tết Dương lịch 2027 nghỉ ba ngày - VnExpress",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEMXg4ak9jai1GcjFZSUtHV2hfUjh4MnhGYjNqYzBabjNXbHk4QkdmNHU3OGtQaEk2TVc1Z3VYRk1veTBSMlJsbEJHTWxpZmlHTWc4bVZvOFYxRS1EWDlqbDZ5dk04Q2pEdkhfd1VqdXZwVVllbVp4MjZoOA?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 23:00:00 GMT",
       "source": "VnExpress",
       "sourceUrl": "https://vnexpress.net"
     },
     {
-      "title": "Chính thức thông báo lịch nghỉ Tết Nguyên đán Đinh Mùi, nghỉ lễ Quốc khánh năm 2027 - Tạp chí Công Thương",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTJOWFlKR29wcF9LVnROQWVSN3NId1N0dU5leDM5aHd1NEZKdEMwbTJKRUZ4cGRRNmUwRDFSYjFOeVlGWHpJT2J1dGJKLXB4aURuUURCMEV5b3Jtd0p1ZjhvdFh1aGZacVNWd3ZPekd5YTdCc2IyVVlLS2RoREN1QVNSTHhOaFhma2Y1aXdYRHB4MmxybzNycE9JTU1qc2l2SDZPMEN4UHh0UDdGU1dfMXFTbGpjUUJBeWlKdXVMUQ?oc=5",
-      "pubDate": "Thu, 29 Oct 2026 02:56:00 GMT",
-      "source": "Tạp chí Công Thương",
-      "sourceUrl": "https://tapchicongthuong.vn"
+      "title": "Người lao động nghỉ Tết Dương lịch 3 ngày liên tiếp trong năm 2027 - Tổng Liên Đoàn Lao Động Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczNBOFktaWhXbFBWeFNXUEtWaW5NU2Z4RFV4aUY2aTJUYVpUaGNPVWtWdl9jeUpGaDNrOWZTbUktUEFDSVRkbDR2NUl2NFg3WG1Id1hVbUt2OWVJQzdRUkVmYjRfejNCYXZ2NWNKMEtUekViYUNrb0VwWmdkRkN2T2hKamItSzJ3SXZmNHRaaDBZTHJnMXJLUy1mMjlJSW5McjBiLUlMS1dmQ3NXWWRSZQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 02:05:17 GMT",
+      "source": "Tổng Liên Đoàn Lao Động Việt Nam",
+      "sourceUrl": "https://congdoanvietnam.vn"
     },
     {
-      "title": "Khách du lịch tới Lạng Sơn tăng mạnh trong dịp nghỉ lễ Quốc khánh 2/9 - Báo và Phát thanh, Truyền hình Lạng Sơn - Baolangson.vn",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWkFZekZ6STBBX052TEVBMHktWXJqRTdXOVEtNjRLTUx3SFVNS3R4bEliY1Q4MU41akZQWmowU1ZwcmlsWGU2VkRzb0NRZVdRTTEzRUM2OXczQ2xadTlxUjh2bVFhTHh0dnFWSkFMN1F2S0kzdVlFWE9GOXFUb0Q3b3VTZ1owQVdPV0ZIN1h1SVd0Wll4ZVlqTXQ5VklueEZvYlJyOUZydw?oc=5",
-      "pubDate": "Sat, 31 Oct 2026 13:31:45 GMT",
-      "source": "Baolangson.vn",
-      "sourceUrl": "https://baolangson.vn"
+      "title": "Lịch nghỉ tết Nguyên đán Đinh Mùi, nghỉ lễ Quốc khánh 2027 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVVJiOEJGOVRqeW9WVXk5empWeEpYUGQzclJwM1hMdTMtaUl6dXRqdnFOSHJxamczS0V1dzBZdnp4R3FMTUdtM3M1SWFuWXkza2h6ZjJkUU5OUEpmU1YyWnZEZ0ZoeUt4SXVhSS1qY0RSY01na1Vja0E0ODNoQWEtWk5QTGdvU0E?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 11:35:11 GMT",
+      "source": "Vietnam.vn",
+      "sourceUrl": "https://www.vietnam.vn"
     },
     {
-      "title": "Chính phủ đề xuất công bố lịch nghỉ lễ, Tết trước 30/9, thêm 1 ngày nghỉ hưởng nguyên lương - Báo Thanh tra",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYlZWdVF5SEwteE9KMkhqak5fOVVkNmRRLTNsUTRTSkFYbFVUaFZxaDNVQm9CNnhyR29hc1BMQjJhTlRsWnZ5XzR3a1lFR2Y1bjlWTmxXLUZDMFYzNEVKMV9iRXBCdXpSU2lvdXF0R1JqUEd3ZklyRlVHOEhKQ3QxY1Mtd19jS2tGUHo4S3NkOTB2NGlZLTdPdjYtVmhpV3hPUVprS0pmZ0w1VW83NTlvV2FIRU5GWEJWMmFUX193cW9jTFpua183OGdIS0hCUHM4MVVTd0lPS3JYdUFVWkE?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "source": "Báo Thanh tra",
-      "sourceUrl": "https://thanhtra.com.vn"
+      "title": "Năm 2027, hàng triệu người dân Việt Nam có bao nhiêu ngày nghỉ? - Người Quan Sát",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPalV4Xzd5M1YwWkZmalZOTXR2Wi1jMDZ6eFZEWXd0ODRvc2V0WVo0aFJtNHFMS1FpUXphX2ZldXNZUEdaV0NaaGNocnp4OVZzbkFTdWNLa1hDajJaUW1xSGtHSkQ4N2tpck0yYzdjeGdSVGF4QXhLNHIzMTJuUVEtZUdycVZTcl9fanNUc1hodFY2Rk9KQXdHaUE5NzFadw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 07:35:01 GMT",
+      "source": "Người Quan Sát",
+      "sourceUrl": "https://nguoiquansat.vn"
     },
     {
-      "title": "Tháng 11 có ngày lễ gì được nghỉ không? Tháng 11 có lễ gì? - CellphoneS",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MTGtVS01RN2M0UTAzSDhBTlhPVnQ4eFQ1bnctRWpyQ0VxSDk3SmlvSzBrWFp6Ukp4eDlNd29OSzRfdVozWGxCeW5zTVphX1RYREhDV1I0eU1TQXg2QTVNX0VVa2s5WXdLVXFIODQwN1BaX1JvSWhjTi1TMA?oc=5",
-      "pubDate": "Wed, 28 Oct 2026 09:43:40 GMT",
-      "source": "CellphoneS",
-      "sourceUrl": "https://cellphones.com.vn"
+      "title": "Luật hóa quy định người lao động có 12 ngày nghỉ lễ - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUy1PRExHdU15cGhoZ3pMb2tBb2l3aFpwbEliWGprN0xOVllpMVE1dWdxaXNPUElLcmhKTFZCLWN6RTdheW5ZUF9TYmxmTzNkdFByWU5YdXA1WUNQT2x4XzZpeFQwTW0xc2xic0NfcU01X2FsYngxNHVYdnBNQmNPTm9icUlMclRKbG9nMUVn?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "sourceUrl": "https://hatinh.gov.vn"
     },
     {
-      "title": "Thông báo lịch nghỉ tết Âm lịch và lễ Quốc khánh năm 2027 - Bộ Nội Vụ",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYy14QzBvc1NTc2tyV1B6YjJ1cXY1Z1dhVWg5Y09ZUW9CMFFiVlRYcTNaVkhmeXptMFhhM0Q2TGlhQUZkdlozaEZlNUM2eFNMblhaQmI5NnhQNmhOOUkyVW55bEJONWx2N0M3MnA5a1J6SWhvMmNEclhNMHdjMjRaeWxVeGlzMWxqY3J6Wk8xaFlBUTR0UG1BVHAwUQ?oc=5",
-      "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "source": "Bộ Nội Vụ",
-      "sourceUrl": "https://moha.gov.vn"
+      "title": "Ngày 27/7 - \"NGÀY TỔ QUỐC TRI ÂN và NGÀY THƯƠNG BINH, LIỆT SĨ\": Người lao động NGHỈ LỄ, HƯỞNG NGUYÊN LƯƠNG - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNaDQ5OWNQSVVBVS1TZXBud2VIZUtQeVpnVlp1c0FKYjJ1aFVCVFpraGE2WW9YYTdiTU5XajhHa2RrY0pGUkhaSXc0SEZPSXRRY2Y1RGJ2dy1oaEQwLXB3azhTUS04NUJlMmxUWHZwVE80dmlQc2E5NWYtUkdCYXU2bjJwT3lYSlBoTTZrOXZDM0ZGN1RmaVZqcXI5bDZVZEFfaXQ5MWVGbVczbThsWnlkdksteVFjSURyNERhbXFMcU1CQU13b2dTX0JkSnh0YThTMFdaTWlCTldGaXpFX1VYTUxNOHA0cGM2VjRMVFFEdDFWckZkTDlmcnBYVVpSLWFzUjJud3l2OWl5OTVJTGRxNnU4bktLMm43UHZN?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:52:35 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Tết Dương lịch 2027: Cán bộ, công chức, người lao động được nghỉ mấy ngày? - Tuổi Trẻ",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOemRDRGgtc3RnVm45clhQTWIwOGVKbEtUanNkbVVXS01Hb0ZadnNMTjlqYk9YWUE1ZFVkSDR2Y01LNVZGX2FRSTRpMkVmQmY3QVlXank0ZHdfTUE1VUxKR1pmRmc2WVh2TTNON2xhNHpoaXFBSld3bVNEQXJhejY0ZGtxSHNYNEpSc3RlOVA1d1hSdFRKOWlhZXp0cFJYd0JFTDg3TEctVzRpVk5Jc3FZVTl3?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 12:55:00 GMT",
+      "source": "Tuổi Trẻ",
+      "sourceUrl": "https://tuoitre.vn"
+    },
+    {
+      "title": "Người lao động nghỉ Tết Dương lịch 3 ngày liên tiếp trong năm 2027 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZnI0anVjU2R0TjJEazRoYXk3QzBrMUZSNHFRWFd3NkgzYzNheHc2WTFkdkx5T3hORTVFN1dnbTI2bHZ2Q3Ffa3p1ZWM1M0pRUUxBRkdzR3Y5YTlJZFZfUWZCVGczTDN0SkozTVY2ZE80YTdGSkhiNjEwNWlLNUhfSVRQQXZEWlRmdHVnSTl4cm45WGs?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:44:40 GMT",
+      "source": "Vietnam.vn",
+      "sourceUrl": "https://www.vietnam.vn"
+    },
+    {
+      "title": "Cán bộ, công chức được nghỉ Tết Nguyên đán 2027 trong bao lâu? - LuatVietnam",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWY3aWxoelpDM21jVm5Ub2hGLXFjVlE4V1BFNUxpcVVMQzN1c2NnZDBEai0xS2ZzUVlSd19ORWpTbjdyVHB1TngzREEwQWtrLWkycjBJOTZaalNjcEF3SjMzVmNJMzhUbmZVcW5MbVFCVHFQak82RG1HMEFuS2RMZ0c0SWYzeld0Q2FiNEVJek1iMnkwaVhXelR5VjIxRmQ3amtNYmU5Q1ZucFJTTlNCZUQ4VkZNRHN5VzRCVHFIcEdPQQ?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 03:06:01 GMT",
+      "source": "LuatVietnam",
+      "sourceUrl": "https://luatvietnam.vn"
+    },
+    {
+      "title": "Bổ sung 2 ngày NGHỈ LỄ được hưởng nguyên lương - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTg1T3g3U3NvTmtOdUwxZDVCTk41cWxlRFNKVW1sQ0VtVkgwSS02QmJVaUd6QXBZMDFqQWJSc09FdU40OUJtRjM0cXBoTVJDRzBmaTlMRno3WmlvUjc0VFRmb0hybzdvanFFLTNfUG1FWWV6YzI4ZDc4MnhIYk5SbWlJaHZuR3kydVRmTlJ1cWx2eEs1WVhOZ3p5SC1RSlNSVVJRT2pJbXBnQQ?oc=5",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Lịch nghỉ Tết, nghỉ lễ năm 2027: Bổ sung 2 ngày nghỉ hưởng nguyên lương - Gia Đình Mới",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFF2M0JBbXM5N1VKRzk1aXhaYTBzREJCNHYyTkRfMVFSUGhiRVpfbjhhRkNZY1VYWXNkSy1NQVdXUk5HMmtfR3lXQWVVZXBzemNJM1RwNnF1cG1FRXJESGVISmpsVFBLYnc0UUZ1VXZsVnVFaHJ0UkZSSWg0RFpUZE5MaWNhSFVRaExFTVE1VWpsa3hVdXlnVk9NUExOVFVlWElwQ0huMA?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 06:09:32 GMT",
+      "source": "Gia Đình Mới",
+      "sourceUrl": "https://giadinhmoi.vn"
+    },
+    {
+      "title": "Tết Dương lịch 2027: Người nghỉ 3 ngày, người vẫn làm việc thứ bảy - Báo VietNamNet",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTFJOS1fbzJWNDMwLVd3Qk5YNWlXNkUtWXJtZ3R2cTVPeHM3QmsyM2tUV1AtSFZUc1pobTZuMUZSZjBTLUZGOGJHUlBvWi1SR0ZlSHU2RnFYQkpXOGFiZ1BoR3p4MDdVYkVETnEyR2h6SmV5MXZSSnd2a3Bsc3d6c0hjTFQ3cS1ra3hwUmZ5c21kQjdXOUhmTmVEZVdCSkNh?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 02:23:00 GMT",
+      "source": "Báo VietNamNet",
+      "sourceUrl": "https://vietnamnet.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ, Tết năm 2027 mới nhất đầy đủ, chi tiết: Thêm 1 ngày nghỉ được hưởng nguyên lương - Gia đình & Xã hội",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdWNJTkJ3VGZyZThMazUtTWxUeEJYcldNOURBckVEeENBN092Mlhva0NyeEc2WGtEN3BKb1VNcHB5T29yMUN2cTZwb2xLVVY3VS04ME93QlYzR3FzcWpmMFNsM2oyYmlXSWVORFp4YXU5RGRVUjN2anNjUVkxOWdXNVl0RWk5SXRwc3hmTmhtV01aVGRoeWI0cFM3M0tlV1dvYnY4VU80S1NXWWlIRlgwSW83NXl6YU5FbV9yYW9YV09NMGpwTTVpbDFtMUd4T3NNZU1Xc3Fwdnc1Vk0ydW5CTHBR?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 02:49:00 GMT",
+      "source": "Gia đình & Xã hội",
+      "sourceUrl": "https://giadinh.suckhoedoisong.vn"
+    },
+    {
+      "title": "NGÀY VĂN HÓA VIỆT NAM 24/11: Người lao động được nghỉ, hưởng nguyên lương; miễn phí tham quan 13 địa điểm - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVFZTSnZtV2NwNGZpQ0NINFhCNk9zNWxCSC0wQUF5YUo5TDd0UWVZSjUzS3pLaFR2cHh3anVVdmdjb2NRc1ZmVnFpU3hyVWxPSENFT2lfSGROWGMxRy1mTG5WWGlCbTVHaS1mX3N1RDhpTWlOUWwtUUFhVWpzcDRGaS1VdGlTTGR6T3gxSHJ6a0dMWnlHV3BmRUg3ZnF0VVpha19wQjkySmkwRUpKNWhmbXB4NGVRMl9DZl9mSXB1UXN5ZEFQMGpDOWo1NFZDeE1ab3BMTl9odVZBUkdodGhtZkhR?oc=5",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Tết Dương lịch 2027 vào thứ mấy? Người lao động được nghỉ mấy ngày? - Bnews.vn",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVXl0cUU1dGo3eE9nQTRxejZSMHduejg4M0JxcnRzLVVCNVhtckItVzdmWjVYOU93LUpaOHhpZDNNOVVwb1NPVjdPcW81bzJwcF85clgwVFVldm52dVRBYlUwQWtPd0xWT0lORDNMV3dlZy1ONmdZdVEyYUlKT0ZNbkNqOENmcGE5Y21Bc205VGZkSkMyMDNNWmpR?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 07:26:00 GMT",
+      "source": "Bnews.vn",
+      "sourceUrl": "https://bnews.vn"
+    },
+    {
+      "title": "Cán bộ, công chức, người lao động được nghỉ 3 ngày liên tục dịp Tết Dương lịch 2027 - Báo Điện tử An ninh Thủ đô",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQREJnWFdiaFZCT0pVOWIxazJEWlBXMHM3SWVuYkg3NUV4d094U1oyMnBBeS04RUZGUmVLcmt6R0g0Q3NQX196ODVEVW4zSkZJYmVqLVZhYnJObGtJX1VtMURMc0dOUU1OWG5icWlubkwzNmtFVWhPZVFWZkdydzNWdzkyTTdqQllDZjNOZ1FGX25qN3BPdnlOLWF0eHI0TDYzNmF0SlVtY0h5MmxBaHFnV290MUlWenNfU3RnRg?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:19:13 GMT",
+      "source": "Báo Điện tử An ninh Thủ đô",
+      "sourceUrl": "https://anninhthudo.vn"
+    },
+    {
+      "title": "Người lao động lại sắp nghỉ lễ dài 3 ngày - Gia đình & Xã hội",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmxmUVByNGI0NUpiZWhKVEQ2Ui1XczJET2FaVG01VWdVVml5QlU3c0ozdk5DTlFUcTBlTW1Kbmh5NjN2MDV3NjVSYklOOFA1TlNYR2d2Q3g5SHh3OVNrSV9raUdVckRjb2NEUklOMUtBcEI4cE5icmZ4X1NFZlYwcm83ZURTMktzbTY0UUxiMURIYjJlR2xENlRQb3RlMWM?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 06:11:00 GMT",
+      "source": "Gia đình & Xã hội",
+      "sourceUrl": "https://giadinh.suckhoedoisong.vn"
+    },
+    {
+      "title": "Chi tiết trường hợp lịch nghỉ Tết Dương lịch 2027 chỉ nghỉ 1 ngày - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2U3MExPZnJLVEhvSzhZbU1FU3k5N1diV0ZOaTNSVGNtaEhsME9TOXg0SlVTMmh6WjdsdnNlSVRKZHVEZkhWdDUtUkxvU0o5dnJSTUFEOVdET2VRZ25zWE1DdXhmR0R4YUVfV19KMTVoTHBLNEtwSXpRSXpMczktbEI2Z215OXRWWVhodU1QSnRrZTJEYjNXWEt3WmFwb00xdEFOU3ZyMjQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 08:18:00 GMT",
+      "source": "CafeF",
+      "sourceUrl": "https://cafef.vn"
+    },
+    {
+      "title": "Tết Dương lịch 2027: Kỳ nghỉ kéo dài 3 ngày - Thời Đại",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXNPcDZRaUl4ZDJsQWVaUzVmTlBTSUttcXVpOHUtaU9nZ204OS1IMVpMMmZrV2pnNXAyOGtpckZJOVhaNTJ5ZFpsZVY4RXJ4d1BHY2hHd0tMWlJudTl1YVdUSkthVlFPVF9ZUlJOUXAwNjJFazhNdG5ob3hBODl1bFJfTQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 02:15:05 GMT",
+      "source": "Thời Đại",
+      "sourceUrl": "https://thoidai.com.vn"
+    },
+    {
+      "title": "Tết Dương lịch 2027, người lao động nghỉ 1 hay 3 ngày? - Tạp chí điện tử Nhân lực Nhân tài Việt",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWhpOUJOekRsaTl0cXhvRzFtX2MxNnFjOGJ0aTZkUTI1Q0hnNk5BejR6a1QyTHg3QWlsekN1ZEtrNHFFeWRBVHFSaEVsckotSlh4Z194b282djNjTktYeDV1aTRPRndLdEk1UGxLUXhfYlZzVzlhcHRjU1JVbGNidHdyRGNPbFJIT196Y1VLNHZUdw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 03:00:51 GMT",
+      "source": "Tạp chí điện tử Nhân lực Nhân tài Việt",
+      "sourceUrl": "https://nguonluc.com.vn"
+    },
+    {
+      "title": "Chính thức: Lịch nghỉ Tết, nghỉ lễ năm 2027 - Góc nhìn pháp lý",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzhyXzVTVWhUOVJETFYzNDA4bndOWHlxbWMxNGVrcWtmVW5rZzNTZEQtS3dxRzU2ZXRSai11bExaVmxOTFd4Y3hGU2pmWm1mNy0yWTB1cHFTVE40SG95aFVJN0FFNVBwT1JSVE1UTXBmdW9vNTNUM1d1SEJrMDZGQlVUMHVYSXBZVlZkQ2tRU29FbzA?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 04:10:54 GMT",
+      "source": "Góc nhìn pháp lý",
+      "sourceUrl": "https://gocnhinphaply.nguoiduatin.vn"
+    },
+    {
+      "title": "Tết Dương lịch 2027 người lao động được nghỉ tối đa 3 ngày - Báo Tri thức và Cuộc sống",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVFpX0Z0bTRPZWdQVHFIcEVfX1RFVWNhOTdPZEkyOEcwTGlzNkpJN0p0UnR0cndlWUs2TXFlMThaMkRjWVBKTEJuNmx6bVZQQV9vcVdSRi1CS2tZa0VkN2l2TjNrVFYxN3V0N0I3aWNtQlZkWkUzZWxtMW1MOFp4UGJwcHJwX01tWWtDNUNNeTVtRXBOYjZqYmJnZUoxbDhS?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 02:47:14 GMT",
+      "source": "Báo Tri thức và Cuộc sống",
+      "sourceUrl": "https://kienthuc.net.vn"
+    },
+    {
+      "title": "Indonesia yêu cầu lãnh đạo địa phương không nghỉ phép dịp cuối năm - Cổng thông tin đài tiếng nói Việt Nam",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWFVHN3NDQ2s5MEl1MXVBQVQwYVZWUWFvN2hjUzVIMm1nbGlQamo4Z3p5TUxsaXF6OXJfM0x3ZVpIczVuR2I2c1czQnpBQXpKa3M1RUt2LU05U0VEYXZSbkh5aUFyRFQ0VXZCVnBkREl4V1d5NVVlVXN4WUNRcnhDNkROWUQ5Z3c3SmtPcms2SnJZWEN2bUU1TVdqb2xKZEFS?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 06:07:21 GMT",
+      "source": "Cổng thông tin đài tiếng nói Việt Nam",
+      "sourceUrl": "https://vov.gov.vn"
+    },
+    {
+      "title": "Nghỉ phép năm rồi đi làm thêm giờ, người lao động được trả lương 150% hay 300%? - Tin tức 24h",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdWRMZ3NQMGkwXzg0REg2OWhSRDc2WXB5OWdnclhFcjNzRXVTZmFTYkdQUzBYSmJtNVdnSVdLeUhRaTVnN0ZLSmJXZk96V2VLNFp4b2ExOU85U3Fha1JmS3hJMlFIYUJ1TDZwbG84WGs2ejlESjZnZzZWOEN1X1pncU45bkFYTXhNY3NrSWJOb0hFVHNwNVd2ZmZCUWxPTnRqdXlKSTJ2cUFTMWRVNGJHdmJ2bnhSd1RCbWhYRTZtT3cyMTJwbll0LVVranZ5YmM?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 03:42:31 GMT",
+      "source": "Tin tức 24h",
+      "sourceUrl": "https://www.24h.com.vn"
+    },
+    {
+      "title": "Những kỳ nghỉ đáng mong chờ cho người lao động năm 2027: Tết dương lịch nghỉ 3 ngày, có kỳ kéo dài cả tuần - Docnhanh.vn",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0daU3FoSF9WcVJydFhTNTFjM1BOX1Atb283NkxFZW84NXI4cWxWb0RUbURMZHhtQ2dqcWxWNTlZRlBmSHZyZjJQM0xjOERLVm5zaE04WlIzeWI3Z015VjdKcU50YmtiQzk5VUY4ZmFtRmJYX0ladmxueXgxaVhVN2ZObGMxS3U0Vy01dlRpdGluLWVxakNyVkx2T1FPMll1dkthZGk4aFhNYU1pNTVDcE1zOWlpRGoxQUpFSnZZV3VDWFJja2p1Y28tcFNjR3VDZmlGTV9IRlZpZ3N0aVE?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 00:09:00 GMT",
+      "source": "Docnhanh.vn",
+      "sourceUrl": "https://docnhanh.vn"
+    },
+    {
+      "title": "Các sân bay Mỹ đón lượng khách kỷ lục sau kỳ nghỉ lễ - VTV.vn",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObmNCcDl5bnFwUjNaMGE5cFRRbm5nVGV6TUN3ZHBzWU8wWFZUZU11ZTh2QjkzVEN0dmRRV1l5azJYUVM0dUhSM0FPZ0hzeDljbUs2RXFCbVRpeXhJNkRmSzEwT3J5bGJZUW1CeTlPNWJkQVROVWlwQzZoZzM2Sm1CODBqZ2ZNcmV4QlhWQ1Q5Szg?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 00:54:36 GMT",
+      "source": "VTV.vn",
+      "sourceUrl": "https://vtv.vn"
+    },
+    {
+      "title": "Chi Tiết: Lịch nghỉ các dịp lễ, Tết năm 2027 của học sinh cả nước - Góc nhìn pháp lý",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSE5nUzV5M1BYQ1dJekRhamxnUUtEeDVwSmh2Y1ZLMEVaaV9rd2JnaGNPenRna05WbDVTcjBMZUNNLWRHWHhEWHViVEVGUFBMOVRka0NwZ1pEV3JaLTI3UkJILUNyUW1vcEZGaUxPWW5ILWlFVDBtWnNuVXFlYjhTeVlwVDVJV3kzMEozaU5kanlST3RleGNaM2U1dXVYZnVoVDlnU2JUVlY2eW1SRVVUOQ?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 03:36:09 GMT",
+      "source": "Góc nhìn pháp lý",
+      "sourceUrl": "https://gocnhinphaply.nguoiduatin.vn"
+    },
+    {
+      "title": "Quy định mới về giờ làm việc, nghỉ ngơi cho lao động tại cửa hàng và kho xăng dầu - baochinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRldlUzRuQnE4NHZ6bF9QNzdlTHFuRVNNVzduV09LaWZnUWhrZmRyNER2V1NLZmhRUEFmaDdXWmR6aXJib1MxbmJHV0FwY3pzQThNblJxQnNxa192eTJDWThJazFkNi1MX1BzanpZNUZ6anY2NFlla3dhX2tEdmtHYldNdkNMckRzZHRCNnNkQ0tZaW8yMnV5QXJGN3ZmRkwyOWhLU2xXLWdnazVlRTdIdXk5U0tXWnlvRTJNbVR3RHQzTFdt?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:29:00 GMT",
+      "source": "baochinhphu.vn",
+      "sourceUrl": "https://baochinhphu.vn"
+    },
+    {
+      "title": "Nghỉ phép năm nửa ngày, đi làm thêm giờ có được trả lương 300%? - Báo Tiền Phong",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ1NwRmU3TVRkbkExVjFHbVRjcGhwUXZpRm5rNWlURkhtMWJ5U3locnJDUElRaUtrbjdPeTFDRnpIdGFmTHBybVU5ODkzUWNnVHdKeV82MEMweUdpWWFLcGVzTE0zY25oc0JweDQ0bDRfTVNFaUFyNUtxTXRSU1pXR0dRdm1iVHV5bFdhM1VWdGVtdUsxMEJPWnNublBJZw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 05:56:16 GMT",
+      "source": "Báo Tiền Phong",
+      "sourceUrl": "https://tienphong.vn"
+    },
+    {
+      "title": "Bộ Chính trị yêu cầu nghiên cứu nghi thức tri ân ngày 27/7 ở tầm quốc gia - VnExpress",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUdoWE1fNnZ1Q21KYzBUMHMtbkdqYXZPcWZvQWxrYmZwVi1WM0k2QnZ2bnkwdGJvckpEVzhwQXJLaWdteGFLaTIxRXM1eHVBNm45bjU0THRyLXJpRUpVYnFYWUNIQlFwR0VEa29KR2NtMENlZEpKWkJGU1hmVVUySmM3bXdJVUpublRMRFFpdmhjQml1SUpYVEVyTjlUYWZaWVJLRVJXN0J5NE42?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 15:13:31 GMT",
+      "source": "VnExpress",
+      "sourceUrl": "https://vnexpress.net"
+    },
+    {
+      "title": "Chủ trương nghỉ lễ toàn quốc ngày 27/7 từ năm 2027 - Báo Nông nghiệp và Môi trường",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWWtpSW5WNDE1NlFmbE1IUFZzaUdUNC03SWdXY0NfeVFSb2dkLV9oYnpERjVYcTV2NV9lbkhqajNQOWluMmRmekRKVUNEU2ktRF9oTGtIQ1JOZk13S3V0TnlfYWlhT2NLZ0JXcXpUc1Q0WTJOZnFyNFZiY3MyYUhxWE1zS0hYNm91M0ltMDdvcnBBUk92Z1BxRUpn?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 00:42:23 GMT",
+      "source": "Báo Nông nghiệp và Môi trường",
+      "sourceUrl": "https://nongnghiepmoitruong.vn"
+    },
+    {
+      "title": "Lịch nghỉ Tết Dương lịch và Tết Nguyên đán 2027 - Docnhanh.vn",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUXFLQUVPS0JLZ25hMlowTEFsc2VDOXdCTk1LcU9kVk9CRHZmd2VHRU91dkRXTVFpVkhuMXVaa0pZNk9lcGpZWHlVQjl3RmVtLXhsX05UVWxPcVVFejBZOVVCTUI0b184dFhENWlLaG9tS094eWI5aGFwVklEM0tTRWtrVmFvOUs2cUtYbFZVNG1iUQ?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 07:13:00 GMT",
+      "source": "Docnhanh.vn",
+      "sourceUrl": "https://docnhanh.vn"
+    },
+    {
+      "title": "Các sân bay tại Mỹ đón lượng khách kỷ lục sau kỳ nghỉ lễ - VTV.vn",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY2tBMldOcVBPLXp6UlRPRlExSGF0Mm1CS1lEb0VoSVE1cGxleFBpU3RGcURmOFJnV3JMQzg4RElnOFRETzNiRVRMMXJyU3BTUHY0M3VGNGNJZTJSQTZDUUJJUTZhUTRWd0J4N3ctMXNFTzVrdDFTNUQwa0haaDR2aF9IWGZ5ZjAxUUlJU2tUMTVqWXkyVXdOdWxB?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 07:10:00 GMT",
+      "source": "VTV.vn",
+      "sourceUrl": "https://vtv.vn"
+    },
+    {
+      "title": "Tết Dương lịch 2027: Lịch nghỉ của người lao động sẽ khác nhau thế nào? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR2JxVjRfVHAwVkY1OTVBbXg4WF82Nm52am5sWnZsWFV4VEl4MWF3bHRoSHp0X0d4NC1HUm12OTQzVU1yT0dBTXduZ3NweGduUmNOWmMxOWJhMG43MDRlV0E5QlJrcmhkWXJMbDZhemRzWEpTeUNKSjdpSl8xNFNqVm5QOGp0bWpiUEtjX1piNFpXNHBsZGFv?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 10:08:15 GMT",
+      "source": "Vietnam.vn",
+      "sourceUrl": "https://www.vietnam.vn"
+    },
+    {
+      "title": "Kết luận của Bộ Chính trị về \"ngày nghỉ lễ toàn quốc\" mới - Báo Dân trí",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEVBX0xMYjRSSlJHNEVTTzEzMXVRVWhxa21TRWdFLUpEUlFVTG1ueXhVTzBraUJoRTQ2UE9KZEtVQk5nRVQ5akhOdmVMZVBHeGRaS1dIMDNKQWxoS3RlVGx2ZEpGZHprZS1ZT0Z4QmJ4a1BZSlBKS0ZOVHhucnRRZGtwSk9lRmFZbEdnWEdqX3NtYmVybjVHQTVWX3IyUGdhN2lIMmZQbEs0Zk0?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 15:42:00 GMT",
+      "source": "Báo Dân trí",
+      "sourceUrl": "https://dantri.com.vn"
+    },
+    {
+      "title": "Thống nhất chủ trương lấy ngày 27-7 hằng năm là 'Ngày Tổ quốc tri ân và Ngày Thương binh, liệt sĩ' - Báo Lào Cai điện tử",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVGIzYzZHWFlZSlpkSVVpaS0tcVRvejF2TTk2Snk1bnJEbElCV29wVk15NDBIS3VwdGtpM0dhSXVZNXZyZkxZdlY1RVUzdVd3TU9oUE5TeE4wMTIyYUE2UmdURFF3T2lYNzVCWlVPdW5Sbml0SnZJZnNtWkQtMFBoZWVieVRaOV90OVZ5OEswNHN1aENaVWhHWnFRMDN0dzV5VFZ3Wi1YY2hKZFJZWGlNVlozTnMzRFRibkRPMlNSc0Q5czZpWDloQTZfMzk?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 05:22:54 GMT",
+      "source": "Báo Lào Cai điện tử",
+      "sourceUrl": "https://baolaocai.vn"
+    },
+    {
+      "title": "Người lao động nghỉ 3 ngày liên tiếp dịp Tết Dương lịch 2027 - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUt0Nlh0TjgwZFgwdWVPUVYtTm9RYzJLTDFIZXVYNVd1RmZVdm4xN0txZFlLcy0xNDRCTjFVZ2E4SDBIVm03c0VyY1p0QXp0YzlPS0EtZHNLenFUUGF4b19xSXB5SUZDN0hlY3F4a25RUF8yNm5IZEpnaWoxLVVaNnFWa0x4ZTA1WEdj?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 14:57:34 GMT",
+      "source": "Vietnam.vn",
+      "sourceUrl": "https://www.vietnam.vn"
+    },
+    {
+      "title": "Trường hợp viên chức nghỉ phép năm không được hưởng phụ cấp ưu đãi nghề - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ2dMY2hUclVQR1pvRVZPRnZOejItdk1CdElnTE81UjA2MWRmYkt0UmwwbURfR3JYcHpRZ1Y1X3BqVU0xRXNGTnUyQUM1MFhYdEpKUDZBMWFzeG43M253bnN1Q1NRR05jcmFLdXd6U1hnb2JJSzhheUZsZUhzTnV1NTJFT3R2WTlOMGE0YUpSemJsQjB3NF9ZdkpiLVZoN0t0enhXdzlOcUVtTTNHcEdF?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "source": "Laodong.vn",
+      "sourceUrl": "https://laodong.vn"
+    },
+    {
+      "title": "Mỹ: Bão làm gián đoạn kỳ nghỉ lễ Tạ ơn - HTV",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3pDSGNhWkxpcHY1LU5UZ1J5ZjJSV1VYYzRpR1dTNmU5RXpiSy1kTVpBS01iS196blM0R1JmTDFjWkx4bmxmWm9QZE9yOTdDRlVhWGlvQXNHT2NqYUhRNnNoc1UycF9SU0hacmdUcTJUM1Ntc2tXbm5OOGxkREtxLQ?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 10:37:00 GMT",
+      "source": "HTV",
+      "sourceUrl": "https://htv.vn"
+    },
+    {
+      "title": "Bộ Chính trị thống nhất lấy ngày 27-7 là “Ngày Tổ quốc tri ân và Ngày Thương binh, liệt sĩ” - Báo Gia Lai điện tử",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVW1WT3oybDJGV05oYWxfZWQwUlkxRXZoYnNBU2xmS2hJYzJxSklZeGZKdDdFTXNWTmRqTnJKQ2ZMckQ4RE5fM0xEazdKWWwwaE1UZFRWZmZ0aXVJMGJVdTZpLUNwenFIaXBoVE9feUg4amhRbEE3SkNpeTR2QV82N2Q4UENBQUUwZFRRZldESDZvZkJLNUN2UUZaU1FidTMzVUFyaDJQMGJqMm1hUXNFNmNfUndGMXk5U0h0Q3hfVUdfM3JVYnd0YQ?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 23:42:02 GMT",
+      "source": "Báo Gia Lai điện tử",
+      "sourceUrl": "https://baogialai.com.vn"
+    },
+    {
+      "title": "Bộ Chính trị thống nhất chủ trương lấy ngày 27/7 là 'Ngày Tổ quốc tri ân và Ngày Thương binh, liệt sĩ' - Báo Công Luận",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTENuM0VGTThwX3JxcGRuaUgwcWJtZWlac3BlLUpYWWtwZ05XNnhXUnI4Y1hFWVZDQzJDbUJiMW1ZUTdDTlNEX2dVRG13Rl9sNmdYdTNHQUNMdlNqbHVWcWJUMjBaUGV2QlVjQUpOMEdUSXo0SGV0YkhCcEIxdllta2YyU2RZby1ramRycGxMSU5BNVIzejNmU0s3U05FWkZ4dno1cEpSUWtldDYxalc2TVNPZklBYkdpTnZWRUh2UW4xRE42dHFGeUc3VXlZVDA?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 05:19:21 GMT",
+      "source": "Báo Công Luận",
+      "sourceUrl": "https://congluan.vn"
+    },
+    {
+      "title": "Chính thức: Lịch nghỉ Tết, nghỉ lễ chi tiết năm 2027 - Blogtamsu.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUEdiWjI1UGgwZ2Q5S3lkcXRvS2R1aG5wYVl4YUNHa3JENTQybEFXVXl6OUt1Mzhma19panR1Y2M0SXRGUjI2cUFCWUdoeERTQk5OVlNKeVdOX3l3N1ZCZExfRmdKWF8zcXFFN2pHM1Vod2h1aDZFa2FKNTAySGlrQXMxVzFzSTA?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 01:53:00 GMT",
+      "source": "Blogtamsu.vn",
+      "sourceUrl": "https://blogtamsu.vn"
+    },
+    {
+      "title": "Lịch nghỉ Tết Dương lịch và Tết Nguyên đán 2027 - VTC News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2dTaFVRMFpPbFJOZUpNVHZULUh6RE5hU0lvMVFrZURGc2djR3laNFVZX25fQzJCMlQwQWk3OGdoNm5PTFN2LTlRbnA5SXB6RmN3TEo0Ynp2ZFJ5QzMwNGZqLVRTV2QtbzFycnFrdFdhU09FRnNFaHRPWW1qSUNJUWFYRU1FY2ZF?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 03:05:18 GMT",
+      "source": "VTC News",
+      "sourceUrl": "https://vtcnews.vn"
+    },
+    {
+      "title": "Thị trường hàng hóa: Đà khởi sắc trong ngày Mỹ nghỉ lễ Tạ ơn - Thời Báo Ngân Hàng",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWxxdV83ZFlWQlNsRWRHMHN5ZzZDcjQ4WkZlTkhLU2dXc2FoYXh1cXFuejBCNlVYNDhwdlBySDBNX0RYeThJLTRmTXdDc3ZPS1NvcEJzN1dlUk1mN281MG1Gdl9qa09STXpFOElFcHI4QU1LV1ZXRVJMMUNMcnhXN0ZOVzRoTUpJS1ZManBWT1JXR2hFX1U5V21yQk1wbnc?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 03:05:44 GMT",
+      "source": "Thời Báo Ngân Hàng",
+      "sourceUrl": "https://thoibaonganhang.vn"
+    },
+    {
+      "title": "Học viện CSND tổ chức Lễ công bố quyết định nghỉ công tác hưởng chế độ hưu trí trước hạn tuổi phục vụ đối với 08 đồng chí lãnh đạo cấp Phòng - Học viện Cảnh sát nhân dân",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZnl3bmZTb3N3aUw1VzZRR1ZhdC1iY3FoaHh2bDFVMVhoRDM1RzNxVHJXNkFFYjQ3bnhSZkVSV2pqaV9EQXI3b2R4RGNMSFBCVnowMlVoSTJJUkVha1lTUGRlOUZYcjIzT3hKLUtfZzZkcDdXbGJZS1dhT3ZRbWUtU1ZHY2F6aXJVOG5rNTZKelJBeFFNczM3M0VDRllIUFI3ckxrTmVLN1c0N0VyLXJDOVBfS1o2cjlnSkJhOUZUWUJpS3EyNERFRGN0YVREZw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 07:35:00 GMT",
+      "source": "Học viện Cảnh sát nhân dân",
+      "sourceUrl": "https://hvcsnd.edu.vn"
+    },
+    {
+      "title": "Đọc nhanh 27-11: Chứng khoán Mỹ nghỉ lễ; Chủ tịch Coteccons lần đầu mua thêm cổ phiếu sau 2 năm - Tuổi Trẻ",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdlNrMkszV3JMNlIzVE1seDR5MTdPTFczZXlkd1NxaklNblZjOEVCZDRkckhLMjRMSkhIQldINmhZTFJnT2JlTTRaeGlnMFlJN19TLUUzUDhuVjdFVy1JNjJQVS1xblUxMkljX1VheFF4RWVjN0FNMjFhRjNmOW11Sk1LTTMxb2pKQjdKU3VxQXlGVUtmZFRaRXFueDQtV3BfSndDbHZXZ3U4NF9YeXJwT0NRQi1zazhQVXZUTGc0OEFrN0JGVTVwaDZuRDBjb2s?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 00:34:00 GMT",
+      "source": "Tuổi Trẻ",
+      "sourceUrl": "https://tuoitre.vn"
+    },
+    {
+      "title": "Lịch nghỉ Tết Dương lịch 2027 - Tạp chí Saostar",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTkpQT2o1Z0tXWlVneHRZUS1tSUczb2NtMG5lWFU5R3M1amE2UnNmSGEwUkszb3JUMnZ6ZVpIYmRGRWp5X2RnMHBfcllqVFRXZ2xmSnZ2M1J1TXdLclpjV1o3WlgwdTBBcHg5eTNuNndEM0htLXZkb2JpSVBRcDQxSTZHQTV2VHAxT04taUloNUxCbzJfOGFOT3ZB?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 07:00:29 GMT",
+      "source": "Tạp chí Saostar",
+      "sourceUrl": "https://www.saostar.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ cuối cùng trong năm 2026 và những điểm vui chơi đáng chú ý - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb1k3VkFPNWgzeDVXUDdnLUZhMk9ENVEyYnRUWTdLSUJhX3cwS3Nubm9KdHhXbHlpa0JlX1RZVkNmMmdpYldpdnNwRTdOQjU2dTduSmNINUVfN3lnNnppSDV0UVpkTWNjOTRRNktVSTk1WHVoUTFCemFhT0Ewc1huNklEbEtXX0w3UFE0Mk1obGxYV0VILTFtRVE3LUxuRkRsclJUN1BySXV6U2U0ZnBLMERnOVp1RkhmRDlr?oc=5",
+      "pubDate": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "source": "Laodong.vn",
+      "sourceUrl": "https://laodong.vn"
     },
     {
       "title": "Đề xuất thêm ngày nghỉ lễ vào luật, người lao động được hưởng nguyên lương - Laodong.vn",
@@ -95,228 +410,46 @@
       "sourceUrl": "https://laodong.vn"
     },
     {
-      "title": "Giao Bộ trưởng Bộ Nội vụ thông báo lịch nghỉ lễ, Tết trước 30-9 hằng năm, có thêm 1 ngày nghỉ - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFg5eHJ3cUpnZ0VHMEdfeEExYU1BU0tSZFplMkZTSHFPRkVEa1QwaTB2VklHeDZwNkVucThpbHYyUldtX3NSN3dack93MkFfdEVnMEthcjU5bHY5N19EODFVYmljNjR3c20xMnFBQWlTakVSUlpfNDdWQmNuUEdaUTlSM3BhUGh6NDZ5R3NSLWl0c2VqQU1KY1labjBQNHNWY21YaHg3N2VrMkR4VWNQMmhJSUdWQjRZOFFRVHl1SnNUcWRzSkgtZ0FNZW5SQQ?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Những đề xuất sửa đổi về luật lao động, ngày nghỉ lễ - VnExpress",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXF1emo0OWx2WUdsMUNuQ2hLcXpVWWcxYlF5bG9ZdmZGSzgtd2VlUm8zWUpDa2ZlWVVyQUxNRi1UeEJ5OUtXMkJvMUplSjRFdkYxeUZDOGFGaU1IdmdTR24wMEM3LVhLSUtnaTlobFNZT1hsZW03MzBsU2lLQ2VuLXh3a2l2Nmp4VXUxN3BROA?oc=5",
-      "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "source": "VnExpress",
-      "sourceUrl": "https://vnexpress.net"
-    },
-    {
-      "title": "Đề xuất nghỉ ngày 27-7 hưởng nguyên lương: Mang ý nghĩa lịch sử, nhân văn sâu sắc - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmo0RTFtM0tiUnBfQXJxdG5xcTFWYnNiVmctd3REZm9OS0tGU2wzbkVHZmRUaEJLamN6SUFISFQ1OHd6WGQwUzNCbWxyanBBQUFncVg0MkdMenM2RFc0RmRKSWtUOGU5VFFsN3hJdW15WkNTcGtUWVd3ZWlGUC14TEIxWmVsWThKd2xFSkZiTG0talcxR1k1bXhzRlEyaENrbVBtZVF1NDg1TnFVREJQRWg5ODgyRmxmVWQtOGln?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Trình Quốc hội đề xuất công bố lịch nghỉ lễ, Tết năm sau trước ngày 30/9 - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM2k5T1BFbHQ2TWlOVHVxaVlrRkNXWnkzdlk3ODJKOURuVm1MbDlCYWEzeHhOaUJNRjB4bUs0MG05OEg0emszcnhhNXR6LXhrU2pKX0R3X3pMcmRCdFpCdHhYczFoWmhWNTZXN3o2TlB6SFFCSFhwdWUzdjNJNjNWSVVvb2lQTXc5WGRvNjdfV1QtRE9GQW9iTjh6a2Z6aUM0aGhuc2JxMVI1NklUcU96blBCbm0yTnNjNmdyR1dB?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "source": "Báo Dân trí",
-      "sourceUrl": "https://dantri.com.vn"
-    },
-    {
-      "title": "Chi tiết 22 ngày nghỉ lễ, Tết năm 2027 - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUtSblB4NjVrVl9WZ0V4SEFJY3owVmpOS3VnOG44VE5yN191WWFoNGxWRUxqZFJkQlFwOHpFc0trbjhkWnl6OGw4SHZpM0xzYXpMZVRHaEgtRTlkc3VhZTFqQTM2NzdLZklFYmg5R3NuWjZfampZMnJKSlZ2WjBIYXJhZnphZw?oc=5",
-      "pubDate": "Sun, 11 Oct 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Lịch nghỉ lễ, Tết của công chức và lao động trong doanh nghiệp - VnExpress",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzF4Y1Z4ZU9UMnJ3VGNwOVFrZGZtaE5jVnE2dFhraDZLdHJ2V1hYS0N6SGgtUHpRRHRxSUJzeFVzOHVKeGhEVjBQTW1fOFhnbmpPWE5RQ3RwZTc3MURDbUVGc3Vjd0g3S2FoQ21WZFRFQVFPdWNRbVJ1a3JWdVZ6MkY2bUEyY0x0Vk1KZTU5Z2Q3U25CcG5kUU5fZDg?oc=5",
-      "pubDate": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "source": "VnExpress",
-      "sourceUrl": "https://vnexpress.net"
-    },
-    {
-      "title": "Đề xuất nghỉ 27/7 được hưởng nguyên lương: 13 ngày nghỉ/năm không quá nhiều - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeGU0NC1JaFpVOGtDdkhEN2JhRUdqZkM5cE1WNGMtUV9IT0xaekpsQk9yOTlScW1HaTM5UXR4RC0zVnJ6Ml9NRlVBVlY5U1JvdVNkT3VMcl85MW03TVUwQ1NSb1JHamoxbWgzd0hablZSVEM0dEhKQVB3U3pyM0hkUVNtSHcyTndUWHJnWll1SnRtQWRubFNBSklsdW01UE92Z2pYbHlkT01wQW0yZUFFU290enY2Q0pxT3QzYUNiU2Z5dw?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "source": "Báo Dân trí",
-      "sourceUrl": "https://dantri.com.vn"
-    },
-    {
-      "title": "Đề xuất công bố lịch nghỉ lễ, Tết năm sau trước ngày 30/9 - Tin nhanh chứng khoán",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTzcxNTFWRF9SWTE0T3VCRjVnU193dXF1bjhwb1c5NzcxZHI0dkFPY0pWWEk0UHUtamtzWmdwMFNxQU05cXRNbXB2M1FyWHlsTmZqR3RCS0FFRF9fSmtyUi1fSHVONURaUUthVzhfYmxiVTg1VUkzWG84MzFFNFE1TDZKanRPdk5kcHVROWVfcEpndGNPYmotcFExRTB6d09ram82U1FiZ1rSAaQBQVVfeXFMT0RGQXllMU1zNWZDS2t0UWlJbUxZTUozSThLdldKSE83WWZldDNmRnJkWFlmMEw2SmhkOXc4c3ZRV3BDSEh0WHlEdExUY3ZWQWJKVXo5SlJjeC12RWM4dzVnV2E1S3VfOXFBWThmeHB6RE1PWjM2ZUtUM2M1Z1NZX2Y4d2Myb2dJV1hicFdjdFB3WU4teEZnQlpvaUhIbmVvcWJoeVo?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:09:35 GMT",
-      "source": "Tin nhanh chứng khoán",
-      "sourceUrl": "https://www.tinnhanhchungkhoan.vn"
-    },
-    {
-      "title": "Luật hóa quy định người lao động có 12 ngày nghỉ lễ - VnExpress",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYwa0JyMVBZWXFjR0Y5MTFmajBHci1kczRNcmFwYlhwN0x2MU9rbUdMS1Q0V2E0STBqbnQ4MzdYcEFVX3BiWHhPVmc1ZjhLU3g4ZG45ZDJQZjc0b2xtNzZ4RUNsY2Z3OEF3U1dNV1E5ZF8zdVFSYWlCZUlhSXZBVUJNakgtVEVnU19nZEFyUQ?oc=5",
-      "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "source": "VnExpress",
-      "sourceUrl": "https://vnexpress.net"
-    },
-    {
-      "title": "Dự kiến các ngày nghỉ lễ, Tết trong năm 2027 - VnEconomy",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WT2ZWS0ZpZHAxYTFYcU0xLXVHdU8tcm1fbVFjcnkzYzhRVUNkSXVzMVU4bXNDcHROR0hPZDNBT2JDUWJUZERldEk4TTNQM0EycVk4TTRuanh0WjVvdlU3aTlmSTVFcWFfRDBnMG5YVlZOY3VzWXVv?oc=5",
-      "pubDate": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "source": "VnEconomy",
-      "sourceUrl": "https://vneconomy.vn"
-    },
-    {
-      "title": "Chi tiết 22 ngày nghỉ lễ, Tết năm 2027 - Tin tức 24h",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUFdaUzRVWXR2S2F0WnliVFJ1aVluS0dYb1BjMzlwTy1KOFhoMkM1OFlyb0NMYi1hcE1iNk5CQm1NdXBRZ0hzYzBpYXZtSS1iLXJtU1pTV3BoWXNDY0xRSm92ZUZLRWZPMmt3WnVDLWw5WGF0RGpUcFdYOWkwdkJTMEhUaDN0OVdwT0dqbVBhUWdzMGc0dUtzUHVTNWI?oc=5",
-      "pubDate": "Sun, 11 Oct 2026 07:00:00 GMT",
-      "source": "Tin tức 24h",
-      "sourceUrl": "https://www.24h.com.vn"
-    },
-    {
-      "title": "Cần quy định thống nhất về thời điểm công bố lịch nghỉ lễ, Tết hằng năm - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1BpTlVIWURLLUl0S1ByNjRzckdHd3ZxRnM1TEw3NkVUeDRrLUxtOHdRYU9kQ3hEbm9PTmpjTUxnMTVRNTJBMXZjMkxZNU44ZVM0Y1VOQjRSTzZ6R0VQbnNTZkZJc3lRd05kN25WQ3I0b2h1UEJ6azRRTnhrUTNSR24yaVJsRkZCQUlwV05GTmV0SDRXTURtaFA2YnNBRnJ2WjJteER6RTNZT2Jsb3c?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "title": "Lịch nghỉ lễ cuối cùng trong năm 2026 - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRTQ0dFF6WkRMTUE3YzNSOVdDRUFCendyOFhfbDFYd3VZWmpoekhNVnVBYW5wMHZXdE5IcTU3d2tERWFzZmJVTUVoaHFySFdHV0lRUExiUGRvWi16d0RnYUZwcWhRdHc4SHhKSlZISE56NEFDS0IyR3ZJRjhLcXFuRHJn?oc=5",
+      "pubDate": "Sat, 31 Oct 2026 07:00:00 GMT",
       "source": "Laodong.vn",
       "sourceUrl": "https://laodong.vn"
     },
     {
-      "title": "Chủ tịch Quốc hội đề nghị công bố lịch nghỉ lễ, tết từ tháng 9 năm trước - Báo Thanh Niên",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdktsV1JxX0MxaVZSQUpOWEpJcWpaN05NVXlNVUVHd3JyV2ZUb29ycUZTaXgzSzAtZEpzenpONm4zUjFfbVE5S0FXaW1PSGlTVmwwU1d2Vm5wTTRVU0QwVk1hMkw4dkhweVN4RkxIMXo0bk15dFNma1dvY0U0S3F6S0puQWttN2h4dWFHT1BLZXpyeU5pTTNZV25vOWdRbi1xWW1RVUFBZTloMkFERndLMVpwcw?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "source": "Báo Thanh Niên",
-      "sourceUrl": "https://thanhnien.vn"
-    },
-    {
-      "title": "Sau dịp Quốc khánh, năm 2026 còn một kỳ nghỉ lễ dự kiến dài 4 ngày - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPalBiSlR1ekI0Qzg3cjkxX1JBenhqUUtMTmlNVjlERk9WU2NvM2Z4Q1Y3MHhqMWwyRUNZLWJvUGppemUzNmtwSkhtMVBHdUp3YldJMjNOT0hZdXZuSHVIWXlrTjFRVWhLOTJMd3E2Vi1MYU9DT2JBREhMd3RYemFTWUduMTIxMTlPd2s1LTlpSnRaOVhEVnI3S2dHUThTYmxzUkpTNjVwa0YwVkhwYmdzdXBZeU9KOGs?oc=5",
-      "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "source": "Báo Dân trí",
-      "sourceUrl": "https://dantri.com.vn"
-    },
-    {
-      "title": "Đề xuất thêm ngày nghỉ lễ, người lao động được hưởng nguyên lương - Báo Thế giới và Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3NMWngyS0dWTlJ5VWNOZ0p4TFIwSnZUR3UtbjNJTkl6SEZteUktTmFyYjlRLU1vTS1OajhwSmtycW1KY2RxVlhDZzJkTk52bVJrZmlZNnV2ZTZwcEI4X2xobUZvdExiZEtTSXRpcF9PM2ZUM3RSSW5CZ295SHl1TU96WTdZenhtWFhiMGZZeVRQTmVnU2YwbDA3ZzhWdw?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 09:49:04 GMT",
-      "source": "Báo Thế giới và Việt Nam",
-      "sourceUrl": "https://baoquocte.vn"
-    },
-    {
-      "title": "Đề xuất bổ sung 1 ngày nghỉ, thông báo lịch nghỉ lễ, Tết trước 30-9 hằng năm - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPXzFFNmVjdV9kaVJXREJPM2t3LWtuVzV3UzNIWTBnczctOThCTVRGTTRMaDhMN1l2WGpMblZHZnlvNC1oNzR0a0ctT0RhbVJtS3ZwbmZvR1NLUWVDRGM0emhac3dqNFlRY3Mxcmtmb01JaGJ3SmhRWnlFbWc5WlZFQTM4S2NSRU9hdllRV3VxUVp5RU9Id0FLLVpwU3psMXROWVhraElHV21VajFVTWM0N3ZHUFFHd3M?oc=5",
-      "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Kiến nghị luật hóa nguyên tắc hoán đổi ngày nghỉ lễ, Tết và nâng cao hiệu quả thực hiện dân chủ cơ sở - Tạp chí Điện tử Luật sư Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2lBeEVxQkpSR29zQVMtc2xMTFVWUFhiX0hMMjVQd3dZc3BqcVVkS0h3a0lwQUl4MUM3UWlmeHdyTk5ZWWtUSHBSV3RmYWpkOHlMdklqdm96Tl9KZFZsbXdSN3hJVndyMVdCcXp6UV9kQ05ucWU1QmdoSm5JTTlyZmcxaEtDcWFqZkdQRVRlYUVrdElvSGRvU1RjbXlINFZvNG5kTUozV2xsSTFqM095d21weW5weUJCVk15d3NZUkJvenFfVm1WRw?oc=5",
-      "pubDate": "Thu, 22 Oct 2026 07:00:00 GMT",
-      "source": "Tạp chí Điện tử Luật sư Việt Nam",
-      "sourceUrl": "https://lsvn.vn"
-    },
-    {
-      "title": "Đề nghị luật hóa nguyên tắc hoán đổi ngày nghỉ lễ, Tết - Báo Đại biểu Nhân dân",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE9tOWxJTG04UElGcjVlc1E3MkE1NXhReTdrOW8xR3dQcUtFeGh2RHByTld0V2p3ZlE4V1EtTER4Y2xyNFZEU09uQl9VaklhdUJXR2d5VGwxUDRtaUVpbFhIa0NRZVJTNmhzWWVCa0xfbUdnMko3d3ZqakVVVEFUNHRxQjRNVHY4V1lrT3VjM1VISGFueVJnUQ?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 13:28:01 GMT",
-      "source": "Báo Đại biểu Nhân dân",
-      "sourceUrl": "https://daibieunhandan.vn"
-    },
-    {
-      "title": "Chi tiết 22 ngày nghỉ lễ, Tết năm 2027 - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQTNUOWhudm5NMm5Mb2V1ZUVpVlNTc1BwOEI4SGlFUHlmNU9iTE8yRkVndWZmclVMR0VhSDdtUmdtcVh1dU5pRVVCUDRUd1RSdDJTVERCVUpMY29sUHJLRi1vSmV0QVNZTVF5b3FyUmxSb1l6ZU80a2lpQ0xSNnBwNUZsTll5YjdkM1hZVXBBN25zUQ?oc=5",
-      "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
-      "source": "Báo Dân trí",
-      "sourceUrl": "https://dantri.com.vn"
-    },
-    {
-      "title": "Cảnh báo lừa đảo đặt vé máy bay, phòng nghỉ giá rẻ dịp lễ, Tết 2027 - Công dân khuyến học",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUFJZLVJsLTNvX1QyNHFFMTJxWGEtdU1HNnR4T2UtUjJYaHFEb2NDZGpJcjFKaVZINzhIOHRVYU5EY29NVkRrUjBPNU52Y09jX0ZnWnJ1QnNwa3R2OVR3TndUdzlOTjl5UTdTekhwcGRNcFlMdXpYMDhZOWJTRkJKcE9obUFueXlQRGppR2l1Q25lNnl3SXRqRGN5UUR6NW1wNF9OSmhtTG1zZmE2WWYyY19qMUszblk?oc=5",
-      "pubDate": "Thu, 29 Oct 2026 09:18:00 GMT",
-      "source": "Công dân khuyến học",
-      "sourceUrl": "https://congdankhuyenhoc.vn"
-    },
-    {
-      "title": "Lịch chi tiết 6 kỳ nghỉ lễ Tết năm 2027 - Báo Tiền Phong",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUk5JaDdYQW9ydEgyaG1IZ3hmRlVHdjFqaWxGUVVBQ2pKSnozcncxbXFCaXFRLWpTTGduTE9wTW5QdFQwbEN3MS1HMmM2eFJkLVp3OVAzcE9BWlVwUXdoTUN0OC1rOGVfVjVqNkZtYzlOM1JvdTFhYlFPVnZLX0FuQXlR?oc=5",
-      "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
-      "source": "Báo Tiền Phong",
-      "sourceUrl": "https://tienphong.vn"
-    },
-    {
-      "title": "Có đề xuất bổ sung Ngày Thương binh - Liệt sĩ 27-7 là ngày nghỉ lễ, hưởng nguyên lương - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONkFSWTk1Rk9VbjVtTTczek44RjgtMWU0dG90ekhUQzNPVWR3MWk4LThjSlo3eW1UR2o1WXRSMGNUX01nalJJMEdGbGxjNjhmaHM2NUNKRG1yUEVIUE1ienYxeFlxM3NOaFlYN1V5LUsxQjhpOUxSY1FDUWdtOU05eWFPbDNEVEcwOFNVTkZPTWlaMnNXRUVMaUkxVU90eGd3dThLSTB3ZDdJZmZ2RDg5MnVPbnVaODdFM0dtVk12cC02ZXM?oc=5",
-      "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Tháng 11, có thể tiếp tục có kỳ nghỉ lễ dài 4 ngày hưởng nguyên lương - Báo Thanh tra",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNnBpbktleUItc3JPelJfNVRuQXNmQXZlNEpFdi1xTnRCQTF3ZF9mdzhFcTBYbTA0ZlRpREdkcTBfZHdZeEJPcXJuWFdJSXZ0Qy03RjI3Sk1lbl9MNjF5dlZibi1EOGw1NWN5NkxRTUtUbzM3Ukp5NVpFWUlDWjZVYTFOZHk1bFFiWjhIRGJOMjBNdXkySXQyRXV6UkZBalNLYWdROFd1a0kxM1FRR1FqZEJOOFpOYVVKZmYzLXRqNkJnWXpmQmVCVVA2dzk3LTA?oc=5",
-      "pubDate": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "source": "Báo Thanh tra",
-      "sourceUrl": "https://thanhtra.com.vn"
-    },
-    {
-      "title": "Phê duyệt phương án nghỉ Ngày Văn hóa Việt Nam, Tết Âm lịch và Quốc khánh năm 2027 - Kiểm toán nhà nước",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05vWFpIbmYybDZMeXN6ZzM5QTktdDJfUXJNaC1MTG9DWkFiNEtOc09vY1k3cW5sMEYydlkyVEZ3TktEX1RBTVQ3c0Q3Qk1yMDN3NEt0NUpkMnUxenBzZ05CQ0pKRUpiVm5fdk9lSXVscHhfUWZwNlVxcjN6X3AzekE4dUl5S0lOdjZpY3g3aWdKYnh4T0RFYWJkNHJiRUdzOElLSFhsdFZLUGRT?oc=5",
-      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "Kiểm toán nhà nước",
-      "sourceUrl": "http://sav.gov.vn"
-    },
-    {
-      "title": "Đề xuất thêm 1 ngày nghỉ lễ hưởng nguyên lương vào Bộ luật Lao động - Báo Điện tử An ninh Thủ đô",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0MzQnpTcWJhWWd4OWc0dHYwMmlmempkVkUwV3NaZkNVV0hiSUlBZ212a2EtVmdsNmg2cDF6dXR6T1RtRjN5cTJkdEUxSTdyRE5ZamdIY19QOE11RS1SZFNUMDc3OVl2bWpuZ3EyWVIxX1JOUk9GSnhYZjFsQ1FuRGJFYXE0M0RGb0V5X1pkUkM3bW5qbE5vdW1RWjZKYkpvQ0RzUl9hR3Y4dw?oc=5",
-      "pubDate": "Sat, 17 Oct 2026 07:00:00 GMT",
-      "source": "Báo Điện tử An ninh Thủ đô",
-      "sourceUrl": "https://anninhthudo.vn"
-    },
-    {
-      "title": "Lịch nghỉ lễ, Tết của người lao động trong năm 2027 - Báo Sức khỏe & Đời sống",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSC1lMFI0V1A1ZVlBYkc4a1ZwR2dobzB3b013Szl0N2pQX2cyWUtHVDl0Q0RuUGxzVElRLU5iYkZPSXlMV1Bka1NDZEdVQlVYYTJIaFE1TEw1MWhhSHpuOXYyTWxKVW84UGxkSmpzemN5aVRqeHpKNWJJd0dJaTZWald2ZjB4WHNzRlRNaG5GdWNZT3d5T3B2UVRHUTN3WUpx?oc=5",
-      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "Báo Sức khỏe & Đời sống",
-      "sourceUrl": "https://suckhoedoisong.vn"
-    },
-    {
-      "title": "Lịch nghỉ Tết Âm lịch, nghỉ lễ Quốc khánh 2027 của TP Hải Phòng - xaydungchinhsach.chinhphu.vn",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMUV1bUM1WFg2YUt2bmFybWR2dGxvTnNSZG1rS2VoT0M3dWYwNmtiaGRheGtlTjBFS1JkMjZ0dkVQRUN2ZWJoTUNLSjNFbkJIUTk5clVJdFBJdjQtcXRIb0JQWlNvQVFWaW1xcXRodzVJYWtaNFJsSTVHdVJhRmMwQTZBSmNGZG85ZDM5RDUtRXF2ampfNlpaeDR3M3ZxRnc3OEJ0V0V1MUdnQndiM0dUN1JwYktZWnctSG85NHBEYw?oc=5",
-      "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
-      "source": "xaydungchinhsach.chinhphu.vn",
-      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
-    },
-    {
-      "title": "Sau 2/9, người lao động có thể được nghỉ 4 ngày liên tiếp trong tháng 11 - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTjdCeGt2Q3Z6NkZMZEI5TnA5RjFIcGZuQkcxMlF5dFFkejE1UkE5aE9qRUVOY2FXVjRSMVJIaHdxZ2Yyc3R5SGJ1enhEMXdVc2w1RVJ6Ml9WV3RxVjJMX0VTZWVZbno5SGF5RE5vcTJjdUR4dnFFUFVnbjVHa0Y4WkRqUGo2SzJJNGpFbkV4QS1DcW9PakNXYWRPckFsS19WMUZDaW1EaW1hZw?oc=5",
-      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "source": "Báo VietNamNet",
-      "sourceUrl": "https://vietnamnet.vn"
-    },
-    {
-      "title": "Không hoán đổi để kéo dài kỳ nghỉ Ngày Văn hóa Việt Nam - VnExpress",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVk5OUxkSkpGRUNEM2U4Sl9meWJvN1dpcDdnZnZ2M2lVdWlFZWc3VENmd3FOMTVQZnlOWXJKT0FYN2xZamhBcGtWTFkydXVGMXNtbFI4bHdsWnJqelU0RG9xcTJNNkNXZnM5NlRQZUd4Z0tfR2htbmxRQWs1Y203NFdXVGZHcWIyc0lGdEJSOV9ZV01S?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "title": "Trình hoán đổi lịch làm việc để nghỉ lễ Văn hóa Việt Nam 4 ngày - VnExpress",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTEd0NzNGZHVFT3c3QmxJWEZKeTJFaWZCNmdDRXFHRWtPSmczZENxYmczS3h3VGNicHd5akZtS0F5cm1mUTY2SWNxcXh5emx1djgyNWo1eXlDM1k3ZjZlVWM4QXlnczN6QXc1bS1TMTlhUmI0Yzk0bS1URVQ1bE1XSTVWME8wRERFek9rOWdvdXV1bTVhYUthWnlpVUdkYjg?oc=5",
+      "pubDate": "Fri, 11 Sep 2026 07:00:00 GMT",
       "source": "VnExpress",
       "sourceUrl": "https://vnexpress.net"
     },
     {
-      "title": "Chính phủ chốt phương án nghỉ một số dịp Lễ, Tết năm 2026 và năm 2027 - Bộ Nội Vụ",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXYxb3JNRDg5bzNVNWphNUUtRTlmaWhtTXNYSHdreHl3cnl5cEN0em0xOFkyQjRYYW1PR3BqWjNWdFk2ajNtZ3lKU1JoZzlNR1lSYkxBWDB0ejU1WnRscmc5a1NNeWlFWkJfVWlHa2dqa0tuT2JBSFpvaDV2Tl9wNmtCdFQ4bUZBcDJ6N0lZSWVaQkRiQmpON2x5VFpFQ0VBVWkzUzZZWXpPQQ?oc=5",
+      "title": "Phó Thủ tướng quyết định phương án nghỉ Ngày Văn hóa, Tết Âm lịch, Quốc khánh - baochinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd3hJLUJQMU5WQXpTZjE1R2ZXM2FHd0RsNGVqaTc4RmxiRmpGSkVPNWdoQWRURTJHUDVaUF9FczEzUk9pV3pVUlhRYWNHVnhnbXplaHR0TDRQT3B2Qkg5aTFrMEhhQnJqSlV0R2ZCNUE0bUVNM2lHMTJFVVJ1SVlTX3c4NmhYSlNkVUFEdm1zNnBoMl9wa1VFcXkxTEtZX2g5SVpZZUlqcGRBeGFEamFTeWUtSnhfWUJGaFB2bA?oc=5",
       "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Bộ Nội Vụ",
-      "sourceUrl": "https://moha.gov.vn"
+      "source": "baochinhphu.vn",
+      "sourceUrl": "https://baochinhphu.vn"
     },
     {
-      "title": "Phó Thủ tướng quyết định phương án nghỉ Ngày Văn hóa, Tết Âm lịch, Quốc khánh - Cổng thông tin điện tử tỉnh An Giang",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSC1FVlBuRV8xVzhEWGJMZEwwR3F3QW5PdHFDR1c5LWFNXzhoeHVabUFPQU5wVmFLbWUwTTNnMWlKSkV1N0F3emxEZW9fZmhQSEVyVFNNM2ZxbzIwWHZKUnZWbUJiMkIxU0RRVzEtRV9pUnZudktWSFRYc2U5aEpCSTNjUmpJR1ZyOGl4b3hiQ25MN3oxU3F2Xzh6NUxvNlZSbzdJ?oc=5",
-      "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "source": "Cổng thông tin điện tử tỉnh An Giang",
-      "sourceUrl": "https://angiang.gov.vn"
+      "title": "Đề xuất bổ sung 1 ngày nghỉ, thông báo lịch nghỉ lễ, Tết trước 30-9 hằng năm - Báo Tuổi Trẻ",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPXzFFNmVjdV9kaVJXREJPM2t3LWtuVzV3UzNIWTBnczctOThCTVRGTTRMaDhMN1l2WGpMblZHZnlvNC1oNzR0a0ctT0RhbVJtS3ZwbmZvR1NLUWVDRGM0emhac3dqNFlRY3Mxcmtmb01JaGJ3SmhRWnlFbWc5WlZFQTM4S2NSRU9hdllRV3VxUVp5RU9Id0FLLVpwU3psMXROWVhraElHV21VajFVTWM0N3ZHUFFHd3M?oc=5",
+      "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "source": "Báo Tuổi Trẻ",
+      "sourceUrl": "https://tuoitre.vn"
     },
     {
-      "title": "Đề xuất thêm một ngày nghỉ người lao động hưởng nguyên lương mỗi năm - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGtwcXdncnlRRnVmdFdXNG82ZGxzOGNBZDFZUTQ4QS0ta09rRXNtTFZEQTEtcUw4ZzZxTEpYTVBCTGktWk5VN3ZVOXcyM1RER2d1NXUza2ROT3lETGZxS2FTOWp4NnhwTUo1MEE3TGFMQmFRVS05VzBraWJRLTVRTzhUTFVVNHBuZTNkY0FfYUdkbzEtZXRsLVR1d3QwVHBiZG9BallpUFBVdWtFQkphRmRUazlDa3hIblJn?oc=5",
-      "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
-      "source": "Báo Dân trí",
-      "sourceUrl": "https://dantri.com.vn"
+      "title": "Bộ Nội vụ tiếp thu: Đề xuất nghỉ 1 ngày dịp Ngày Văn hóa Việt Nam 2026, không hoán đổi làm việc - Báo Tuổi Trẻ",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFdMMGs2bkRHS2FaNS1RRmdCeUF3X2RGQmJ5dGREQ0JDdG1mSUFTWFhOSjc1MEFJZE1rMXBwa0VsYlU4R093ODNzMWhnc3B6N3k2dTA3dFAyV0V1M0dmMlk2UkZ4Ym5IMG9VN1VLZnVoTHhoMjd4Ni1LLWNaMTU4T0NWUW5CUG9vZ0xwZGdXNHVzdEtadlp2NzhSelVIWGNPeUlPZE1tZGd2QXh2MjNNbTBscjhGZEJjZVkzdFkzZkVUTnYwNEMzSzhOMm5Dak03?oc=5",
+      "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT",
+      "source": "Báo Tuổi Trẻ",
+      "sourceUrl": "https://tuoitre.vn"
+    },
+    {
+      "title": "Người lao động có được nghỉ lễ 4 ngày vào cuối tháng 11? - Thanh Niên",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1lhY1ktWWVpcjg2MXBLdi1PTXJ3YlVRalV2R0xYWG9fS09ybDdrbEQwV0x6dkc5VWx4aExhcG5ueDloUENOYTJnWDIwRmttQ015V1ZXa2VVTjJPc29pTkZObC1tOXlDUnp1Z1hPNkVBZ0VSc1hDRFJza0NROUVWV1M1amhaVzNyN2xlbGY0Z25oOF82blJoU244c0hLaEFa?oc=5",
+      "pubDate": "Fri, 11 Sep 2026 07:00:00 GMT",
+      "source": "Thanh Niên",
+      "sourceUrl": "https://thanhnien.vn"
     },
     {
       "title": "Sau kỳ nghỉ lễ 02/9 dài 5 ngày, kỳ nghỉ lễ tiếp theo là ngày nào? - LuatVietnam",
@@ -326,116 +459,11 @@
       "sourceUrl": "https://luatvietnam.vn"
     },
     {
-      "title": "Bộ Nội vụ tiếp thu: Đề xuất nghỉ 1 ngày dịp Ngày Văn hóa Việt Nam 2026, không hoán đổi làm việc - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFdMMGs2bkRHS2FaNS1RRmdCeUF3X2RGQmJ5dGREQ0JDdG1mSUFTWFhOSjc1MEFJZE1rMXBwa0VsYlU4R093ODNzMWhnc3B6N3k2dTA3dFAyV0V1M0dmMlk2UkZ4Ym5IMG9VN1VLZnVoTHhoMjd4Ni1LLWNaMTU4T0NWUW5CUG9vZ0xwZGdXNHVzdEtadlp2NzhSelVIWGNPeUlPZE1tZGd2QXh2MjNNbTBscjhGZEJjZVkzdFkzZkVUTnYwNEMzSzhOMm5Dak03?oc=5",
-      "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Chính thức: Nghỉ 7 ngày Tết âm lịch và 4 ngày lễ Quốc khánh năm 2027 - Báo Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd25MS2ZhS2RFellCRUZBb3BSNFB6elJrVHhmd28yNHJwd1lYRERFRHl5bTZFeWNPaEdZWWlMbnhLNGhESXFQcVpCNVExRXpSYWNnLWs5R2tDOUZKR0gzUDRUdERQUy15UmQwOER4S1lUWHQ0cF9kTlltcW9jdVotRWZJSHVBc3BVbXpIVGptZDFIZWhnTWRoRmdLM1UyUEZ6MG9ZTW9qbU0zcktxVHc?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Báo Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Đề xuất bổ sung ngày nghỉ lễ, người lao động hưởng nguyên lương - Báo VietNamNet",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQl9pblBpbTMyb3hBWS1lWEdLS196UnE3d0tuZjc4aWVBMHM0Z0loZjBjSEo1SHJaLUhySGlORVFRMmdqcVFRNGdxTHM0ZDNVZ0xacS1YV0xSWUJSNUh0MEpEX21tWEpYYVo3aGJOQy1rc1V2bjVwLWZYclZWb1BFZHNLWjlkY04xNUNFaG1PdlFsOG5sV25uQV8xS1A5QQ?oc=5",
-      "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "source": "Báo VietNamNet",
-      "sourceUrl": "https://vietnamnet.vn"
-    },
-    {
-      "title": "Ngày Văn hóa Việt Nam - 24/11, người lao động được nghỉ, hưởng nguyên lương - Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzV4bEE3WXBfd0xFbnNhRWthMU96ZHdRajYxQVBQQmpTQUNuUWJaWUNpSlQyTjRIN1ZEaTRtN2tXQ215aDgzTkNmZU9YR3FjNDJhVUZEdUxKZVZMY0VxZm9ucGpKcUtQUnBrV2dnZi1EZUZaSHpKc2tlM09ZdTZobUp3d3lEQ3FmWEtUTXVMcV9BTmdDcWVpQ25RVi10VXF0eXNHMU9aeUVJZw?oc=5",
-      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-      "sourceUrl": "https://hatinh.gov.vn"
-    },
-    {
-      "title": "Bộ Nội vụ đề xuất nghỉ 1 ngày dịp Ngày Văn hóa Việt Nam 2026 - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUQzQ0RCeUwtcTlfWnc4R3JMb1ZXY3NyeWV6ME5sLTRlVWU2VlJ1T1ZTLW1FZUxHcDRYemEydzFjWENiUjNFdlBtaGtiQWZTMEgzYnJhVkVPcUJGeFBuMG5EdVd6VjhfSXRodld1MENHZFFjdFBCMlhNeWg1NEsyOUNQYWNuRjlPRVZpSHRuQWtQMVNEcVdLdFUwYmhtNzh6UGxuLTJQcVhRcmVPLTFOVA?oc=5",
-      "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT",
+      "title": "Sau dịp Quốc khánh, năm 2026 còn một kỳ nghỉ lễ dự kiến dài 4 ngày - Báo Dân trí",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPalBiSlR1ekI0Qzg3cjkxX1JBenhqUUtMTmlNVjlERk9WU2NvM2Z4Q1Y3MHhqMWwyRUNZLWJvUGppemUzNmtwSkhtMVBHdUp3YldJMjNOT0hZdXZuSHVIWXlrTjFRVWhLOTJMd3E2Vi1MYU9DT2JBREhMd3RYemFTWUduMTIxMTlPd2s1LTlpSnRaOVhEVnI3S2dHUThTYmxzUkpTNjVwa0YwVkhwYmdzdXBZeU9KOGs?oc=5",
+      "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
       "source": "Báo Dân trí",
       "sourceUrl": "https://dantri.com.vn"
-    },
-    {
-      "title": "Lịch nghỉ lễ Quốc khánh 2.9: Người lao động có thể nghỉ 5 ngày liên tục - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeUJIdU0zX3BMSlpWYTM4TnhDY25wc0d5X1pfbE5COEpPM1Y1VHBJd1hXWGpXT3JERDdIWVp4QTVLZWY1WnBTdDI2VURlcFQtcVQ1OVZtWGRZLTNBeEJMU1JqMVJFcFFQRkFxRE1ONXNBamJ1N3czWlVaUFlBdjh6bUh4TkJ4LWdKOWFtR1pLLW5TQ1Aycm1BREVnc3ZJdjl0Y05GM0NYZDZUSm94clJiME5DcWhRcW9R?oc=5",
-      "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "source": "Laodong.vn",
-      "sourceUrl": "https://laodong.vn"
-    },
-    {
-      "title": "🇻🇳 🌼 🌸 CHÍNH THỨC: chốt nghỉ 1 ngày Ngày Văn hóa Việt Nam 2026 (vào 24/11 sắp tới) - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNekJoX1JxcnQ0OWtxODdJLThNRWppNHdGc1dmd01GeWhMTTZWQVZsZHl0V3JzQjFMUk9VZFUwdlBDYlFYRHM5eTIzaGUzMndiSUtCQjRUUlY3ZUFZSUlxWVdDc3lYY21ucTg3REp3clFJcHdfM0dXV2s0ZkpteFVpaW5yR1kyMUZadXlIVU5kcGxZb3J0YkJjTkxoQWUxaG9Ld05OT2JIMzZlamhWMmExMlVEbE53cTY2UWZ0VFAxM3lwWTZwRExLZ09EV3hZcGF5SWU4M2Fob1U5ZnpYV1lqNFRJU2o0RWt1djNGaFNfc0RkVVBESW5Vd2ZHYXQ3TmtNXzlLYkd2aC1HWV9EcWpxR21zODlNRlE1ek85S3A3SXBUZHlCbnhxTll4aWxrMldtblRMeExrZ2RnVU9k?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Facebook",
-      "sourceUrl": "https://www.facebook.com"
-    },
-    {
-      "title": "Đề xuất bổ sung 1 ngày nghỉ hưởng nguyên lương vào Bộ Luật Lao động - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbldZZ2FGZzE5SWJwd0ZDdDN0ZndQNEt1c3N5TTJLblQ1cF9qb2J0MktSS1hGMjdJcHlRejdUZGtRSFV2NW52SnpoN1haNTdvTmRpTTRlLWk4bE53VnF5LUNuQTRHSVdPRG5rdTZIY3dteHJ2MF85YmJsM3E2R3B1ck9rVWIwektrYWx2SWJSMFo3TnV2RkhLbnFqNXpqOTl3MkNhUHlOYU03Zw?oc=5",
-      "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "source": "Laodong.vn",
-      "sourceUrl": "https://laodong.vn"
-    },
-    {
-      "title": "Luật hóa quy định nghỉ dịp Ngày Văn hóa Việt Nam - Báo Tin tức và Dân tộc",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSnBlcWtJUEF1ZUFEckwxYUhMWk1SaWZEeGtQbmE0dDRwRVpuREtNUEZIdk12SDg4bXoybUhERlBWWmJua21hYTNWNHdVY2dROWV6TzdGTzJteE5Xb0ZUT1pkTXk5SmtsZFJ1N2RoNjlkZkxaTG9SaDE0bUxZV2I0dHY5RWFWeHQwYktiVGduQQ?oc=5",
-      "pubDate": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "source": "Báo Tin tức và Dân tộc",
-      "sourceUrl": "https://baotintuc.vn"
-    },
-    {
-      "title": "Lịch nghỉ Tết Âm lịch, nghỉ Lễ Quốc khánh 2027 của Hà Nội - xaydungchinhsach.chinhphu.vn",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXVCVHlfTjlnZ1hOVks4NlRGV2Z5Yk1GS0RnSC1tYUlsb0Fyb0Zha2s4TDJ0WS1QbFRMYXNtdkZkRDV3X3BET01GcHRiaW11MVA2dFV0LWRZOHNmbmhObnJmbFZKTF93S1NqeVhDMWNVZDN4TXBTUEpRc2l4bklPaURrd3p0WU5SQ1FqNVQ0bHFWMzMyVmV5UVYwUlR2T21lMkpNUFJPcWZQOTVDQnJNUXpGUklKVlk?oc=5",
-      "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
-      "source": "xaydungchinhsach.chinhphu.vn",
-      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
-    },
-    {
-      "title": "Đề xuất người lao động được nghỉ ngày Thương binh - Liệt sĩ - VnExpress",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ1F2YnRoSVpKWkY3QlF0T1RiYVpobm5PNGFTb1dYU1FzNll1YmZlV2JNVDdYenVRQ01aNkMxUkJ5dWhaTFBCS1ZQWVlpZjc3NUR3SHU5TmowTjBkMVBzYl9VX3A3X3oybXAzSHJuQ1RoTGZURGN1WjFNS254d1ZhZjV5aXNyV2cwRDJUNDBLSmVPQldtcmNZ?oc=5",
-      "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
-      "source": "VnExpress",
-      "sourceUrl": "https://vnexpress.net"
-    },
-    {
-      "title": "Hải Phòng: Thông báo lịch nghỉ Tết Âm lịch và nghỉ lễ Quốc khánh năm 2027 - Thuonghieucongluan.com.vn",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSXRmTTRwNVZJcXlhNWhfZVd5XzBMc1pEMkIwUHR1bjByOVI2OUFfZUdQY1pLaUw3NEhPMWN1RXUxTHU2Z1R5MUxNeWlrMWs3YW1nVnBoZC16RmFPT3V3UWNQbmg2cTBEMVh3RUlTeHhOUVdIY0VFMUxkTjgxeE5xWVExZGUwWU9HaF9saWhWZmxkMjh2bUQyT2ZEVk5YT2FYZldRZGdqSldhbjktLUtwcEl5Qi12NDF1eEpv?oc=5",
-      "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "source": "Thuonghieucongluan.com.vn",
-      "sourceUrl": "https://thuonghieucongluan.com.vn"
-    },
-    {
-      "title": "Nghỉ 5 ngày dịp Quốc khánh 2-9: Bộ Nội vụ lưu ý lịch làm bù với công chức, viên chức - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3pscnh3S0R5LXE0MmRqdUtvQW1sTS14V3h3cmZGVWllV0JrQUxEMVZIaXRhczFMeENhc0pmQmpqUElEalVXelB2cFRjYWtfSW5tZ3NOblBpZk5yd3FBUlBvUEw0Q2pXQ2o2UkVQQlFGc214WGlBaklhX2dxeVhad1lXdE50MkxqcXZXb1pYRDVqeGtFUmlKMXF5UWw1bTRPbk9kREFZbFhKN3RGdTlPUE96SVN4bzBBb1lFajNGRVJMdw?oc=5",
-      "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "ĐBQH đề xuất \"luật hóa\" việc hoán đổi ngày nghỉ lễ, đề xuất nghỉ thêm ngày 27/7 - VOV.VN",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHdmRFdOY1BUcVpfQ1lOSXc5VnZBMTY4OFA1MXphRTVkZUNiNGlLdXhUclBDbU10el9vblAyVTBlM2g5RTNiRWM2SWFpSFJzVmR4NF9Ja1d1R25qdVd6Ymx6S09sc2dMUmVTQ1pNMEZzRVgxb0thRnhkdEpRUUF5R3pYQTBRcm9IY2dmeWRQdHA2OHUtdU5lUGJtNDQ3VWphVVN3VHpwQzdKUExkVGRXRVRabHNHNm8?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "source": "VOV.VN",
-      "sourceUrl": "https://vov.vn"
-    },
-    {
-      "title": "Tháng 11 bắt đầu: Tháng này lần đầu có ngày nghỉ lễ đặc biệt, hưởng nguyên lương - شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aZW95ZzVwNVhfaUx5ZGRreGFTSzFLM08xUV9rV2UxSURCNUZIOWVQYnJ0cXFnV25feDRNMHhFbHpZWmVfazd6ZGpqdUVkaXRTNmcw?oc=5",
-      "pubDate": "Sat, 31 Oct 2026 23:01:25 GMT",
-      "source": "شبكة تواصل الإخبارية",
-      "sourceUrl": "https://twaslnews1.twaslnews.com"
-    },
-    {
-      "title": "Lịch nghỉ lễ Quốc khánh 2.9 chính thức: Cán bộ, công chức nghỉ 5 ngày - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUk5NRTBSUk1xakpaQ2RfRUFJaVBzZFl6bk5haXhKbTNQVFpRcG9TdndfSmJfNGc4aV83dS1FazhfaEhaLTU2NURnaGROSGVxeEcwOW5oQ3VjYk1KT0F2R2JWenJ0SklrUFl5c09fMVFCNW5MX0tTaHA5cmZhckExN1kzZGZRcWtBeE1FelNmYUJlOVNvQ1BRZXRaamxiV2dhelRoRnlMUzFxTVZRaE0waW5BMU5Gak0?oc=5",
-      "pubDate": "Tue, 28 Jul 2026 07:00:00 GMT",
-      "source": "Laodong.vn",
-      "sourceUrl": "https://laodong.vn"
     },
     {
       "title": "Ngày Văn hóa Việt Nam năm nay người lao động được nghỉ mấy ngày? - LuatVietnam",
@@ -445,116 +473,25 @@
       "sourceUrl": "https://luatvietnam.vn"
     },
     {
-      "title": "Lịch nghỉ lễ Quốc khánh, Ngày Văn hóa Việt Nam 2026 - Báo Phú Thọ",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM2d5SHdqYU5mbDYxQlpwYjJNT0c4em1TRmlQTHJrQjcyY3NLb0dwZmc2QWhQZnN2QVN0YWxteGhmWGN4WWJPVndKMXFna1YyY19XSXBVM19NTWg3anZQb2d3N3RPS1lfc2sySjVkbjhTc2U1RWZVejFOQi1idDhkN3g4RmJuZ3ZDQ0E?oc=5",
-      "pubDate": "Sat, 15 Aug 2026 07:00:00 GMT",
-      "source": "Báo Phú Thọ",
-      "sourceUrl": "https://baophutho.vn"
+      "title": "Tháng 11, có thể tiếp tục có kỳ nghỉ lễ dài 4 ngày hưởng nguyên lương - Báo Thanh tra",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNnBpbktleUItc3JPelJfNVRuQXNmQXZlNEpFdi1xTnRCQTF3ZF9mdzhFcTBYbTA0ZlRpREdkcTBfZHdZeEJPcXJuWFdJSXZ0Qy03RjI3Sk1lbl9MNjF5dlZibi1EOGw1NWN5NkxRTUtUbzM3Ukp5NVpFWUlDWjZVYTFOZHk1bFFiWjhIRGJOMjBNdXkySXQyRXV6UkZBalNLYWdROFd1a0kxM1FRR1FqZEJOOFpOYVVKZmYzLXRqNkJnWXpmQmVCVVA2dzk3LTA?oc=5",
+      "pubDate": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "source": "Báo Thanh tra",
+      "sourceUrl": "https://thanhtra.com.vn"
     },
     {
-      "title": "Bộ Nội vụ đề xuất nghỉ hoán đổi, nghỉ lễ 4 ngày dịp Ngày Văn hóa Việt Nam - Báo Hải Phòng",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0h3VHFxc0RvNERVMXVab2hoUTRNeWlWMloxWVRhdm5McHU5el9CbDVGRHlMek5RYjVLZkdOWEoyYU1jYXIwSTN5SlV0eWpzaTEyU1hCaEkxMHFNeFMtZmVnWVBPSmpOMnZWMF9KSkpxbVFZOFJoSW5OOUFvYXZBLUh0aHBvbmxGMXlqVXFHUjkzYTZ4eklpYXRoU3RySThldWx5dHczcWxLRWc?oc=5",
-      "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
-      "source": "Báo Hải Phòng",
-      "sourceUrl": "https://baohaiphong.vn"
-    },
-    {
-      "title": "Bộ Nội vụ trình Chính phủ phương án nghỉ Ngày Văn hóa Việt Nam 4 ngày - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU1liMXV6dEVGRlVtYnlJTGhRbV9ySlE4YmZyTndBbDg3aWhDVXh6MDU2UjVINmNiTXJIcWhFX3RYNjVEUjJ3eklZQlItVEVvNmItVFc1NjdNY3J6TllqMHNwMVhMZl9jNDdCTlpCN0o3RHZQSklOTEgyajVkZGtCUDN4MS1oVXllVjRFcXp6TjhZTldsUXV0RkwyZjJBWTNBMWx4OXRpanp0Zi05?oc=5",
-      "pubDate": "Sat, 12 Sep 2026 07:00:00 GMT",
+      "title": "Lịch nghỉ lễ Quốc khánh 2.9: Người lao động có thể nghỉ 5 ngày liên tục - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeUJIdU0zX3BMSlpWYTM4TnhDY25wc0d5X1pfbE5COEpPM1Y1VHBJd1hXWGpXT3JERDdIWVp4QTVLZWY1WnBTdDI2VURlcFQtcVQ1OVZtWGRZLTNBeEJMU1JqMVJFcFFQRkFxRE1ONXNBamJ1N3czWlVaUFlBdjh6bUh4TkJ4LWdKOWFtR1pLLW5TQ1Aycm1BREVnc3ZJdjl0Y05GM0NYZDZUSm94clJiME5DcWhRcW9R?oc=5",
+      "pubDate": "Thu, 20 Aug 2026 07:00:00 GMT",
       "source": "Laodong.vn",
       "sourceUrl": "https://laodong.vn"
     },
     {
-      "title": "Lịch nghỉ lễ, Tết năm 2027 tại doanh nghiệp có gì đáng chú ý? - Báo Hải Phòng",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ0h0ZHRKNVpIejRpTWV2RlRNZ2o4RUlwZHdsSUs5eEwxTzlacWZUbWRhaFF4cWZuUEpEUGN4Y2JkN3owQ2RxRHl2eGhXNTNGdlhyUV9MTVFtQm9IOG5rLVQxdXpXR0tVcm1KTTBwX2ZlWjYwa0FzVi1UVE55dEZtZTlEdEJVVGtyUWxsSExvR3JnTjFLbTlkcHN3?oc=5",
-      "pubDate": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "source": "Báo Hải Phòng",
-      "sourceUrl": "https://baohaiphong.vn"
-    },
-    {
-      "title": "Đi làm ngày nghỉ lễ Quốc khánh 2-9, người lao động được nhận lương gấp mấy lần? - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0kzUms4UnhwbGlPbFZMMDBvcldPZ3FTVWsyY25oR1BodWljMkJZLXVQYjd0TDlBZDB4SF9HUEVaRHRTZVB6WldHdHNHWXpVRkdpRy1JZHVmU084TDdWTFhneFJ6LTh5TnBncnBIMVZsdnpyZk5CenVMU0VMRHFXQXFyQ0tuSzNQY3VYQ0RFWFhGUkQtY3QtRTlfM294NnJVay1mT3JQVjlzVHhObFpxTU5jN0VSSTJob28w?oc=5",
-      "pubDate": "Sat, 29 Aug 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Sau Quốc khánh 2.9, công chức, viên chức có thể có thêm kỳ nghỉ 4 ngày - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnNkSENuNGtXc0NPMlRnNzY4NVJqMDVYTE1vdW1mbWd6NUdWTktHZDR3ZWFGZmVlOGlvODlqMDBxR3AzZnFidEZMWEI4Nk9WVFJHdHM4bWhCZGxDalEwblRwVVo1b3ZxQjVYY0szVzV5bjJNZ1ZYWl9FSHN6aVVDcS1hSmk2VFlnZGJETFBnMHlIeEk1emJmS0l2ajVjMEx2al9aaUFNWHE1QQ?oc=5",
-      "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "source": "Laodong.vn",
-      "sourceUrl": "https://laodong.vn"
-    },
-    {
-      "title": "Người lao động ở doanh nghiệp có được nghỉ Quốc khánh 02/9/2026 liên tục 5 ngày? - LuatVietnam",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX0NXSUV5Ni1zQWhEdGRqeGJtbUFuZ3BLRlRvU19CTktTSjRnR29vc0pnYm5xaGtueWxOck9aXzlncjhaVWx1TVcxRUtCVWVWcXZqS3RpQkRjTTFHSmVYY09yVjhDc1FOMkc2bnppUGFBN0dtOWFVb2U0Wktaemtfb0NObjJVOXVsak1waHh4SkpTZkgtTUpfRm9Ec3ZmMHBZbERYM3FvVExLWjM5S0F1aWZTMEF5N005UVBRTTRYSjc3SnY2UjduTEhwaTNwT1drMHdTZ1N3YVdPZVRubmlR?oc=5",
-      "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
-      "source": "LuatVietnam",
-      "sourceUrl": "https://luatvietnam.vn"
-    },
-    {
-      "title": "Trình bổ sung nghỉ một ngày dịp Văn hóa Việt Nam, không hoán đổi làm việc - VnExpress",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2hKZ2kxOGo1djRJakxkQkozLU9ER2dUTEJVNFRYb3NSMDFscEJydS1NblNES1NaYjhrWXB5MmZ4dzg4VkRHMjBpTy1fbGNLcnNiZF9GVGhmQkJMRWUya0pYazBKSXhkdm9xNDR2TlpLa3ZwY1dmMC1hbFB4ZTRwWVpkQThkZS1keDc2TlJDSXNBNEotb2hpTVJlcTNQLUtaUnVkY09uNTAwZ1k?oc=5",
-      "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT",
-      "source": "VnExpress",
-      "sourceUrl": "https://vnexpress.net"
-    },
-    {
-      "title": "Công chức, người lao động được nghỉ ngày 24/11, không hoán đổi ngày làm việc - Báo Tiền Phong",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUdTemFJbW10MjVlNzlOMTM2MEdUNWtHTTFtbjg5SmZkWUFXU0EwYkhFaFg2NDdUUFo0OHRHUlZCYnZuY2RSbW5PLWZKRm1SdEFudWk3dm43OG1LNld2UlF2RmdZMlZQRHNhZUVDcmptLUk0VEFXZzhwdjEwcXZHQklNV1J4QmNkUWZRQ1N5aFVvTG5rNDhpbXpkM1pPNDIzanFSWV95dmEyY1RnUW5r?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Báo Tiền Phong",
-      "sourceUrl": "https://tienphong.vn"
-    },
-    {
-      "title": "Cần thống nhất thời điểm công bố lịch nghỉ lễ, Tết hằng năm - Báo Hànộimới",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb05zcUttR0p4T3Z4Z0Y5OXZuSVlnaWp0aVRVV3NZQm1JT25VS2VxRjgyX2ZzS3ZBbWsxOFVBb2d4dUphekRJVmNJZWhqSk5sZ0VWMkZyY0NYTUU1eFBaQVNFR0xLR3c4OEJZbFhXYWYycjRMeDNpNG9kMmZ6QTFrU3M1dTdwb1Y3Zk5MV3ZLTy1jMU1tRWc?oc=5",
-      "pubDate": "Wed, 21 Oct 2026 11:23:01 GMT",
-      "source": "Báo Hànộimới",
-      "sourceUrl": "https://hanoimoi.vn"
-    },
-    {
-      "title": "Lịch nghỉ Tết Âm lịch, nghỉ Lễ Quốc khánh năm 2027 tại Hà Nội - Tạp chí Điện tử Luật sư Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXNPalJVM2Nzamh2cVA3Z1JaYV9ybkU4ZjVFZnZFQmJpSWdGZ05RSlRMYnBiMnVidHV4RlJSLXlOOWJDREtTX0xKcHNzSENrMG82NndTZ2J1czJoaGRyYXd2T2ZrY2kyZDhteVlkcHlsOEs4aTlTdDRPV2JBNzUyVFR4WkZqLWkxM1Fsa01pNFU0OFU?oc=5",
-      "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "source": "Tạp chí Điện tử Luật sư Việt Nam",
-      "sourceUrl": "https://lsvn.vn"
-    },
-    {
-      "title": "Doanh nghiệp được lựa chọn 3 phương án nghỉ Tết 2027, phải thông báo trước ít nhất 30 ngày - LuatVietnam",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOWhmQkpoTUZtcUNoYjA3MVFteUJ1OXFPQl9JdTZ3Wl9OV085RUJEOWxnenFiNEY3Y0JxZDRuQ0JiQkk2UEpnMVlzVW9TangyOV95UWtCOF9rUW1pTlZBQ2JaS25PN0M5OWhaam9UclpQS1ZEQVNWZTF1OFlnUzJybkVSaHQ3T21QaW5zbmd5aXlMRWxOSFZVQ2lLRmpiN2dlVzZsbUZ2Zm16Y25VTUk2d2Q0eGxhUUdJZTV2b3ljU3lzcjJnVDEzN1RMbmxRcmNEa2kzOXBVNDZZdGxLWnFnaUJpek1lODg?oc=5",
-      "pubDate": "Sun, 11 Oct 2026 07:00:00 GMT",
-      "source": "LuatVietnam",
-      "sourceUrl": "https://luatvietnam.vn"
-    },
-    {
-      "title": "Dự kiến lịch nghỉ lễ, Tết năm 2027: Có kỳ nghỉ kéo dài 10 ngày - moitruong.net.vn",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTlPa0JnRi1MdXRJX001T0hKa3RTeGdFSTg3YWhMZkhIZEd4bVZURXJ4bFdVeWY3R1AwdWRBNUotUTZHWjBRVk5FS2U3azZISWgwLXpSV2tsVWlvdXJiMTdXMWZzblVWclRwbEhJZk9XZ3Y5M2VSWU9Oamxmc2FGdUU5SlRCR0VuS1RhVnVnZi1sQ2FCRGtKLUtueUZKQQ?oc=5",
-      "pubDate": "Sun, 06 Sep 2026 07:00:00 GMT",
-      "source": "moitruong.net.vn",
-      "sourceUrl": "https://moitruong.net.vn"
-    },
-    {
-      "title": "Đề xuất NGÀY VĂN HÓA VIỆT NAM 24/11/2026: Nghỉ 4 ngày liên tục - xaydungchinhsach.chinhphu.vn",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc2pSMFlPNC1iY1BiZGc0SFlmYkdTeGZ1dGdNZjBFNkZfcGo3SzBreWhQdTRIRkZHT2JQWks4Yjc4NHdjdWtJRVU5eTJHTWhyMTRNMV9LVkluOVYtbk9IVG9xZ0xKc3VlZTRHRlFTTXJZb3c2aFBjN3IybW9LbjFuTjJ2RUd4eUFWeFoyQl9Eblp3eklyQ1BnZ1NrTjZSLVpZSHlnT3V2MHN4TWxON3YzdA?oc=5",
-      "pubDate": "Wed, 05 Aug 2026 06:38:30 GMT",
-      "source": "xaydungchinhsach.chinhphu.vn",
-      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
-    },
-    {
-      "title": "Bộ Nội vụ nêu lý do không hoán đổi ngày nghỉ Ngày Văn hoá Việt Nam - Công dân khuyến học",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOVJaZ1dTN0NUMDdxajlkOGJzTmJ3QktxMC1EaU9RZVR0bTN1MUxUR0I4MDJqZWVkMS14R2FtTzhuUnlHTlc1VXZUOGVSZzFwTjZQRHJkZjJSM0xLS3MxRWNSbm84TzNJUTcyYk1sMTlEbHo4a3V0VWFzTnFUdklBOG5yckNaWGJ2bGZQNDdxQjZCYTZ5R2gyTk8wM2ZuN2lTTUtoOGhhTnh4WnFKWjRhZFI5ZmVJdw?oc=5",
-      "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT",
-      "source": "Công dân khuyến học",
-      "sourceUrl": "https://congdankhuyenhoc.vn"
-    },
-    {
-      "title": "Chính phủ chốt nghỉ 1 ngày Ngày Văn hóa Việt Nam 2026 - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbkM4ZGVqQm84WFkzV00zdW5jd1pCM25BVmd3cGtwZXl5ZWpBZVNPQloyRkUzX3hQTHVJN3NHMlRqOUZ4TEIzSWdIT0dnUktPTHcwS2VRdFBwSUYydnBER1BvajA1MVNPV3BIRnF2SnBHQU84RTFjZXoxVm9zQm1uLVNacmpONDUtZWo0Y3RKeW5jcEdRUzl0UWlZd0IwV29fVG8zS1VqYw?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Báo Dân trí",
-      "sourceUrl": "https://dantri.com.vn"
+      "title": "Ngày Văn hóa Việt Nam - 24/11, người lao động được nghỉ, hưởng nguyên lương - Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzV4bEE3WXBfd0xFbnNhRWthMU96ZHdRajYxQVBQQmpTQUNuUWJaWUNpSlQyTjRIN1ZEaTRtN2tXQ215aDgzTkNmZU9YR3FjNDJhVUZEdUxKZVZMY0VxZm9ucGpKcUtQUnBrV2dnZi1EZUZaSHpKc2tlM09ZdTZobUp3d3lEQ3FmWEtUTXVMcV9BTmdDcWVpQ25RVi10VXF0eXNHMU9aeUVJZw?oc=5",
+      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "sourceUrl": "https://hatinh.gov.vn"
     },
     {
       "title": "THÔNG BÁO LỊCH NGHỈ LỄ QUỐC KHÁNH năm 2026 - xaydungchinhsach.chinhphu.vn",
@@ -564,144 +501,207 @@
       "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
     },
     {
-      "title": "Điều chỉnh phương án nghỉ Ngày Văn hóa Việt Nam năm 2026 - Báo Đại biểu Nhân dân",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkpuRGxqNGg2dEZNRFdZV0Ytclc1SDBoLUpmM0lBcUdsekI0Z21mLVpUTlNFbnRjanNzNlJKQWotb1l2MnJ3TXZGYl9vT3c4Mmh1WGMzVlNILXQ3T2hSOFhrZTJiWDNaVnVrOXJQMTF3NlRPQXFlTXNfc0JlQlF6U2V6bnN3WVk1Q2FvZ1Z6Z3pXTm9Id0pVU0FHS08?oc=5",
-      "pubDate": "Sun, 20 Sep 2026 07:00:00 GMT",
-      "source": "Báo Đại biểu Nhân dân",
-      "sourceUrl": "https://daibieunhandan.vn"
-    },
-    {
-      "title": "Còn một kỳ nghỉ lễ dự kiến kéo dài 4 ngày trong năm 2026 - baove.congly.vn",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3RHdlk1RXJ0T1k0VVlHNmoyamZxWW5RNkhhbzQtelNIamk2OUExMUhNOWpPam9TS1pEWnZ5SWxJOGVLS3E0X2I4bVppR1BxSFB1ZHA3OWxGX21ZRmV1bVhFUkZXR3k2OVFXTHJFTFZTZGdXWkhpZnIxTUJqR1YzRkZHUU9EeE9fRTZBNVVfbHZkdkZPNWRF?oc=5",
-      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "source": "baove.congly.vn",
-      "sourceUrl": "https://baove.congly.vn"
-    },
-    {
-      "title": "Ngày Văn hóa Việt Nam 24/11/2026: Người lao động có được nghỉ 4 ngày liên tiếp? - Báo Thế giới và Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVHNRNFctbjVCTmthNUdEUnl1N1VVXzUtNUM1T1ktRmtZUGxPa3hndEZqem1rOTktcVFaekJ1ZVZrbHFEVms5eVYtalZZNU5lQW5ueHoyTERCSUJVT2hPOXJhS1pZbk1ROGo2V3J5RHo0Y29VR2NvQWwtbU5DUmFiU0lwZC1iX0NoMlZXT0wtcGdoVE5jMUdHRGxpbWFpZVNJMlBpMFFhWU9YUU0yc1pJ?oc=5",
-      "pubDate": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "source": "Báo Thế giới và Việt Nam",
-      "sourceUrl": "https://baoquocte.vn"
-    },
-    {
-      "title": "Trình Chính phủ phương án nghỉ lễ Quốc khánh 2027 kéo dài 4 ngày - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGN4Z3M3cmpsWDJUc2hYTXFCNmZlckNpS0ZLVEJDYW02ZGxfTVEwM28yVkJnenhWV1Q2WmxGSkhxYTJoQW1QUExXNFNwS0VCLTFCc1FIaDJyUkQwblZBdVBiMzV6VWtRS0FvWUhzdG8zQmE1Mnh5MFVyYm9RNVN0ZTZDRVd3amxlU01VNnZna3VBRFZuUHBDekNWQ0M5ZzAwNExtQW9R?oc=5",
-      "pubDate": "Sun, 13 Sep 2026 07:00:00 GMT",
-      "source": "Laodong.vn",
-      "sourceUrl": "https://laodong.vn"
-    },
-    {
-      "title": "Chính phủ đề xuất thêm 1 ngày nghỉ lễ hưởng nguyên lương vào Bộ luật Lao động - Tạp chí Điện tử Luật sư Việt Nam",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3hqck9HSTVMV3YybXdvVGxlMFhhcXpfUi1rTXUtOWFWUkxYYlhscjljTkZlQ0FqdFM0SGRUMFRwQko5RjJCck1pc1h4Mk54Nk1hTDNLakF5QmNUaERoVUxLVWZCVUIwS3MtaDJwZjd6NUpNMXh1Ujh6MXhBT2N0OWgzSWlscV96b2xWcG0ySDRPOURmdmxObFhVWVQyVXNhYzZybFZpQ1RRUQ?oc=5",
-      "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "source": "Tạp chí Điện tử Luật sư Việt Nam",
-      "sourceUrl": "https://lsvn.vn"
-    },
-    {
-      "title": "Người lao động có được nghỉ lễ 4 ngày vào cuối tháng 11? - Báo Thanh Niên",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1lhY1ktWWVpcjg2MXBLdi1PTXJ3YlVRalV2R0xYWG9fS09ybDdrbEQwV0x6dkc5VWx4aExhcG5ueDloUENOYTJnWDIwRmttQ015V1ZXa2VVTjJPc29pTkZObC1tOXlDUnp1Z1hPNkVBZ0VSc1hDRFJza0NROUVWV1M1amhaVzNyN2xlbGY0Z25oOF82blJoU244c0hLaEFa?oc=5",
-      "pubDate": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "source": "Báo Thanh Niên",
-      "sourceUrl": "https://thanhnien.vn"
-    },
-    {
-      "title": "Đã có lịch nghỉ tết Âm lịch và nghỉ lễ Quốc khánh năm 2027 - Tạp chí Kinh tế - Tài chính Online",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHY3eUxWSzFYOG5vaGZzbUgyVmRjcXZZQ19pOE1fVjg2NHJVbzl0Rl92RUxSZ3hsTU9TZFZuLTdGZUVpbTFpV0UyT3BhRWJLNV9VaUN3TTl6SEZLV0NIVVpSLW14R2tnVExHMjIydHZLMzNPNGNoUmVSd005SHdhSDF3aC1lZDBvQ21vaGRGOGxBNEJUOXgtUVNmdEYwdHVRc3l2R0ZVa2dHaEZhMWc?oc=5",
-      "pubDate": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "source": "Tạp chí Kinh tế - Tài chính Online",
-      "sourceUrl": "https://ansinh.tapchikinhtetaichinh.vn"
-    },
-    {
-      "title": "Chi tiết phương án nghỉ Ngày Văn hóa Việt Nam 24-11 kéo dài 4 ngày liên tiếp - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2RhM2tQUWRxaFRpZFd6M0dBeXZ2SC1id2VFQ1pMZS1WbFg3aEp1V24zcEV3enFOeENTM1J5dDZmWWhFcUZhZ2tsVVF0RXJTbXQ0cjZmTzFDSi1WR3VUR2tGMVZWXzUyZFMwbVRvMGpuVzdVS3FrU2xicHhWTF96THVQSFpBOWVnZ3dicjBZNVlYenVLWXpRY1lJaHZBT2wzcklMVWttb0NRZENYY3ZvOS04QXd1U0NKRHc?oc=5",
-      "pubDate": "Sat, 12 Sep 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Chính phủ đề xuất thêm 1 ngày nghỉ lễ hưởng nguyên lương vào Bộ luật Lao động - Tin tức 24h",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWTFwM3o3c0JiQ01CTDVVaVlRbWVZcDBYajlOZ2drTDBqelhLR3RvdXVsSzdWQWxwVTBtRVNsN19FOE5PV0dMREFIclNkU2RXcENVZnlHdXd5cGE3YXlSN1BYQ0xYWG1LZ3NiTkFIb0V0UVdQTUdNTndhMm1NQUNOdTRFWU80VFFsNHF3V2kzX1FVbE9WeU1xQ3JhemRORTZ2QURQYjczNldDYm9uSEo2V1l0bVZRTlZUdzNlMWR0NzFZQzdDcHVVbThqdU54QU5LZlE?oc=5",
-      "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "source": "Tin tức 24h",
-      "sourceUrl": "https://www.24h.com.vn"
-    },
-    {
-      "title": "Hai bộ đồng ý phương án nghỉ 4 ngày dịp Ngày Văn hóa Việt Nam - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb0dic282MVZ5bWhyeElHTnd4eTQzQlAzcmNvSjBSVk1UQmc1dzJqZGI4ZmtCalcya0lOTkpVYTJWU1RtQlNveGE0LUNxYmpJcU5NQzlvV3RtZFBrWGY3dnpHdi1OcGY0UEtqRVNtWmI5MWg1Y3FNcnlsb1BkM1FDbS1sVXBHaDQtaEk3cG5XRnhQWmhxM003RE9EZ3I0ZTBLRmlSVTVnRGhweEExSWc?oc=5",
-      "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
-      "source": "Laodong.vn",
-      "sourceUrl": "https://laodong.vn"
-    },
-    {
-      "title": "Kỳ nghỉ lễ Quốc khánh 2/9/2026, người lao động được nghỉ 5 ngày liên tục - Báo Thanh Hóa",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMkN0ZHp1VHdHczM4SWhYekxFSjNUSTlOb2d4OWlVNTNyeGlXdGpwN25oalRHMms2bVl0djZjTzhRaHBJeGlfM2U1T3RVeGpkU09DNUlFZC1tUVMzbDhLS1hhUVJuMi12YUNiRU9pcnZ3cGQzNHZCSGV6NXRGY1lMdzNtY0dYYVZTbWVpWk5ZZjBJNHpDdTVfTDNPWlJnY3BFZTZkNWdybkg?oc=5",
-      "pubDate": "Fri, 07 Aug 2026 07:00:00 GMT",
-      "source": "Báo Thanh Hóa",
-      "sourceUrl": "https://baothanhhoa.vn"
-    },
-    {
-      "title": "Nghỉ Tết Âm lịch 2027 kéo dài 7 ngày, nghỉ Quốc khánh 4 ngày - baochinhphu.vn",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTU85N1V0RFVXVHBKV21iZ2xKYk01cUVpMHhxUUlZSk5mUUlWRzRuNFJVMDl5dGl6dWpKZUl4aGtvYi1GaENya1ByamdzXzlJQkNxSFBHZkVnaFE1MnB5RUNFWGxvQWctal9HR2RwaFp6RmZZVjBuOGNxdmhFbl9sTEtwSzFaUTIzX2w1T2NtbUFnTjVEbzNEZTBMNjcza1JkUVlBZUM2REE?oc=5",
-      "pubDate": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "source": "baochinhphu.vn",
-      "sourceUrl": "https://baochinhphu.vn"
-    },
-    {
-      "title": "Lịch nghỉ ngày Văn hóa Việt Nam 2026 chính thức hiện nay - CellphoneS",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0NTJTRUV1UnRHTmpkUTJ2S3MzZWxuTE1Sb19FTlhteFZBeExDX3Mzak5oT3U3cGNOZVFCSjdXVzZ0eXpsVlZYdXIyWVJxVVIxbGY5ZThlVnJlY3d1LV9wdnM5cWNuVW5yamoxbHpNRk40Mk04NUhiTQ?oc=5",
-      "pubDate": "Thu, 29 Oct 2026 04:46:22 GMT",
-      "source": "CellphoneS",
-      "sourceUrl": "https://cellphones.com.vn"
-    },
-    {
-      "title": "Năm đầu tiên được nghỉ 1 ngày Ngày Văn hóa Việt Nam, làm gì có ích? - Tuổi Trẻ",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVRoY2pyUnc0Rko0OGdhNmg5MElkRUlYMloyZjNYcE1CMFVLV3J3NUc0WHYxM2xLUm8xLXlkaThtS2lKNkU4ZXhfamJrZ2d0a3NBZDczUkVOalBlZUg4aWpmNnBOVlJZZ3lOaDRDRTllWlVlWjJnN3FmVVFPbTBNS1B2OGxVX3F2RW5LTDNEaS1mc3NtbjB1MmFaeWpld0FVRV9naDdwOWdmLU0?oc=5",
-      "pubDate": "Sat, 03 Oct 2026 07:00:00 GMT",
-      "source": "Tuổi Trẻ",
-      "sourceUrl": "https://tuoitre.vn"
-    },
-    {
-      "title": "Dịp nghỉ lễ Quốc khánh 2.9, người lao động đi làm ngày nào được hưởng ít nhất 400% lương? - Laodong.vn",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTDdPR1dCN0lPUWdFenVVdklKdWVwLXhSNkFOTG02TndfVG8tdDR3SnlwbFkwaGo5MjhBc3l2c2ZtNmw5OFcwRjJVUUhTNlNjTVlpQXBzZGdPN3lTdUMwZlZfMWFLQnBzbkYtRVZTd3NVdDlBTmtiMHRFTVIydll3YzRYaXNGSzZRS29DOEVZX000QWlrN1lSeWw3OTZDVEFyTXhlcGJ6bG9PZTAzQS0xS1VrOGpLUWxkTm5KNG5wOG9aU216NV9hZG5Tc0ZpQQ?oc=5",
-      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "source": "Laodong.vn",
-      "sourceUrl": "https://laodong.vn"
-    },
-    {
-      "title": "Đề xuất thêm 1 ngày nghỉ, thông báo lịch nghỉ lễ, Tết trước 30/9 năm trước - Báo Dân trí",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb2ZoREZkWTZmWGdsNnpMMURXbWdJM2M5U1JtU1dnbHlnX2hmckdLRGRaT25SUFB5eU14ZFMzYTdWVW5JR2UtSTNub3JaQmMxOUVZeExjM1JkOE5UYUFneVdBbThZSXJfbGQ2TmJrTnpud3ltQ1JxRGFfODE5UXlXZVN4UzAwTlZBRXpUSTJHaGl0WktMd0w0cnp4U1F2UGFrNHZkNGxjd2p0aDdQdTh0QzVsWTU1NGRNQkh2bGd3WQ?oc=5",
-      "pubDate": "Mon, 03 Aug 2026 07:00:00 GMT",
-      "source": "Báo Dân trí",
-      "sourceUrl": "https://dantri.com.vn"
-    },
-    {
-      "title": "Bãi bỏ 02 loại giấy phép, bổ sung 01 ngày nghỉ lễ hưởng nguyên lương trong dự thảo luật mới - dangcongsan.vn",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeXZJVndsV2FIR0duYzdmNXFjQjhCaV9tNllsbkZiUzBhWURMWlQ3MjFwR3l4TVM1cllrQmJRdjhWa2F6cHBObkM0b2xoSTk1NXhaaWNQT0tWTTQwOC1lY1NKalhqeDdZWlBHTXlhb1d6VjlFMUV1dWtkRzFNNUhFakJocFZuRktiUUNndF9YQlFvV0VvQjZ0aEVNOTlpNzhHcktYUkRNU3lzUWxTdG5CX2FmRkxSWDEwU2g5VG9vekdBNjJfNDRCMkExSkRIbG5US1JJZjYyYjFSWnkz?oc=5",
-      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "dangcongsan.vn",
-      "sourceUrl": "https://dangcongsan.vn"
-    },
-    {
-      "title": "Đề xuất bổ sung Ngày Văn hóa Việt Nam vào danh sách nghỉ lễ, Tết hằng năm - Báo Hải Phòng",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV0JUNlV3YTVJelFJaVdfM1BVbTVzcTlWR084TF8yUmdUenZWWk1CQjY2eS00QXFPUU9jWkdldmFxV2tXTVpFdUMtR2l4Z3VTcUNHX0Z5UFo0Tk9uYy03N25KaVlUa3hEZXlJQkFvbXJQb1Jkb3FTNE5idUN2eG9LSm5UclFpTjA5SThXTVhSdTNtWmlWNTBBWFdYa085Smh4NzBsQnQ0WGFKVjQ?oc=5",
-      "pubDate": "Tue, 08 Sep 2026 07:00:00 GMT",
-      "source": "Báo Hải Phòng",
-      "sourceUrl": "https://baohaiphong.vn"
-    },
-    {
-      "title": "Lịch nghỉ một số dịp Lễ, Tết năm 2026 và năm 2027 - LuatVietnam",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUxVTHlZN2xOdFN4Ykp4YnVXa1piY0tXc1ZjclF5elZUYlhpdWx0cTh1NWkxSldOY2k1OUE3SGI1R2dZQVRZT2NDWS1fODRvY3lINXB1eVJPWl90Qll3VHoyUnd5YmdtLUNUS25XbmdLTXI1akpnTFZSSDhHSGtDOHFjclNhSGxNbGVrdGxQajNrbG5fRW4zbVE4VlpNa0dqWlBmeEJXNGJWaVpEY0oxQQ?oc=5",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "title": "Người lao động ở doanh nghiệp có được nghỉ Quốc khánh 02/9/2026 liên tục 5 ngày? - LuatVietnam",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX0NXSUV5Ni1zQWhEdGRqeGJtbUFuZ3BLRlRvU19CTktTSjRnR29vc0pnYm5xaGtueWxOck9aXzlncjhaVWx1TVcxRUtCVWVWcXZqS3RpQkRjTTFHSmVYY09yVjhDc1FOMkc2bnppUGFBN0dtOWFVb2U0Wktaemtfb0NObjJVOXVsak1waHh4SkpTZkgtTUpfRm9Ec3ZmMHBZbERYM3FvVExLWjM5S0F1aWZTMEF5N005UVBRTTRYSjc3SnY2UjduTEhwaTNwT1drMHdTZ1N3YVdPZVRubmlR?oc=5",
+      "pubDate": "Mon, 17 Aug 2026 07:00:00 GMT",
       "source": "LuatVietnam",
       "sourceUrl": "https://luatvietnam.vn"
     },
     {
-      "title": "Thông báo lịch nghỉ Tết Âm lịch, nghỉ lễ Quốc khánh năm 2027 - Báo Quân đội nhân dân",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWZQeTJmWGpWWEJySE1iTEhLZkZzWDJPNVNaRWtDMVkzd0xON1BselVPbklyYUdyV3FKUEN4czRGLS1sbVEwbzktVDZoN1RvRFA1TkE3SXJleUxEYy02VGRpaTBnblowSmpPWnM3NWNZTEUyRmdLUi0tanp2SUxldkc5dFpzX1o4QlF6X3lVUnhxdVhqNFJV?oc=5",
-      "pubDate": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "source": "Báo Quân đội nhân dân",
-      "sourceUrl": "https://www.qdnd.vn"
+      "title": "Lịch nghỉ LỄ QUỐC KHÁNH 2026 và các chỉ đạo bảo đảm an ninh, trật tự dịp nghỉ lễ - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPamhSWWFnaHB6M3k3VG1NWFd0SkhlM0ExZ0F1V3ZUSzh3aUNEYXlKdFdsQllQa3pjT19SNVlCZmNTWFVqNXVld29QYmdEeGI2VGxwaVVvSnMxeVhJOXVRZHBWdXMxX2duU3JfM0hreFRtTl9ESzNhbXRfd3RGdEl3a3E5bUlzM3ZjN1ZYcWRsSjRDQldVbzNueTBTcnUzX182WkVFWXdadE1ib2Z1d3N4bmZ2Um03RFdzT1RndkYtYjc?oc=5",
+      "pubDate": "Wed, 02 Sep 2026 07:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Đồn Biên phòng Kim Sơn tổ chức lễ trao quyết định nghỉ hưu cho Trung tá Lã Đình Nguyên - شبكة تواصل الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwN0RkNklRM3ZQLTRCMFZDcnV6aGgtaE01SVZQTHo1djFlcGNaSk84Z2J6YnMweFRvXzlTLTllb3lkbU9tQ0hKQkc4ZzQ4Uk1DNEEw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:33:14 GMT",
+      "source": "شبكة تواصل الإخبارية",
+      "sourceUrl": "https://twaslnews1.twaslnews.com"
+    },
+    {
+      "title": "Bộ Nội vụ đề xuất nghỉ hoán đổi, nghỉ lễ 4 ngày dịp Ngày Văn hóa Việt Nam - Báo Hải Phòng",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0h3VHFxc0RvNERVMXVab2hoUTRNeWlWMloxWVRhdm5McHU5el9CbDVGRHlMek5RYjVLZkdOWEoyYU1jYXIwSTN5SlV0eWpzaTEyU1hCaEkxMHFNeFMtZmVnWVBPSmpOMnZWMF9KSkpxbVFZOFJoSW5OOUFvYXZBLUh0aHBvbmxGMXlqVXFHUjkzYTZ4eklpYXRoU3RySThldWx5dHczcWxLRWc?oc=5",
+      "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT",
+      "source": "Báo Hải Phòng",
+      "sourceUrl": "https://baohaiphong.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ Quốc khánh 2.9 chính thức: Cán bộ, công chức nghỉ 5 ngày - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUk5NRTBSUk1xakpaQ2RfRUFJaVBzZFl6bk5haXhKbTNQVFpRcG9TdndfSmJfNGc4aV83dS1FazhfaEhaLTU2NURnaGROSGVxeEcwOW5oQ3VjYk1KT0F2R2JWenJ0SklrUFl5c09fMVFCNW5MX0tTaHA5cmZhckExN1kzZGZRcWtBeE1FelNmYUJlOVNvQ1BRZXRaamxiV2dhelRoRnlMUzFxTVZRaE0waW5BMU5Gak0?oc=5",
+      "pubDate": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "source": "Laodong.vn",
+      "sourceUrl": "https://laodong.vn"
+    },
+    {
+      "title": "Ngày Văn hóa Việt Nam 2026: Bộ Nội vụ đề xuất nghỉ 4 ngày liên tục - baochinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFlDLU1JdFdpQmdLSFZtYXJpUXdYUWN2b0U0U25uQnRFWWxOMmhaOGFGdnVkVXVIZnIyekVlQm9YZlE4V0ZPVWZoOHdKZHFESzJSSHdSa1c3eXV2NElWQjBxSDN4dV9iM1JheHc1MmZmYkVnc1J6T2pVMTRSMXdKQ3VUYlRFeVNHbE1ZanNDVm10WVh1QnE4SVVlbFZmQ2lCOXJ0RVBqWGo5NUVZTWpaOA?oc=5",
+      "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "source": "baochinhphu.vn",
+      "sourceUrl": "https://baochinhphu.vn"
+    },
+    {
+      "title": "Bộ Nội vụ nói về đề xuất sửa đổi quy định nghỉ lễ, nghỉ tết; bổ sung 2 ngày nghỉ dịp QUỐC KHÁNH - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX01CTVBHSUw0X0ZzcVBVZl9HeTVVMDFHdG1PcjVkeVQ1QTlDVS1TRFNUMXhjT2xGUXBROUdkbV9tTkc2YzgwZkVYY3BSalcyUEZra0FjV1pYYXlzQmZPdFFVNUwzUEpIU2tXZUxMVXB3UUlFdXlYS2k3QWYyWlkzMlg1dEM4UkFSRDVkY1pfcl8yS3hhYzhVa1FDai1od19UMTFOM2Zad1hKQmJoM19mY2pLNG4tUDdkUi1mZ1I3ZngxM2pNbUFHczlIS3BaWFR2Y3dzSkV4alhqNzFwbVd0QmJXUGE5bWphLVlpSg?oc=5",
+      "pubDate": "Sun, 28 Jun 2026 07:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Từ hôm nay (01/7/2026), người lao động chính thức có thêm 1 ngày nghỉ hưởng nguyên lương - LuatVietnam",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVms1VXRKMi1feFVadFVxV1J1MkpPMktxemQweDZuWWtDNUVnTzA1dG9JYnF1ZXUwSG80MjVMQ2V4SzB4OWhqUnF0YkZHQWRTWTJwUVJSUWlwRkNJQm1lTFJ0SkhVLUUzamc0VHB2OTJnZXhOeEEtdkNDa1h6a2ItemtrSTF6bkNwSXNTc1ZoS01falFpandlNmhVX0pQR0lSaDVMTGNYMll2cU15cGJzWUZ2U2JPVDRBTjY2eHotRFVOUzdTczQwZjNxbEV5TlJaS1ZXWEdWS3hKZ2tvX3VoT2Vn?oc=5",
+      "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "source": "LuatVietnam",
+      "sourceUrl": "https://luatvietnam.vn"
+    },
+    {
+      "title": "Hết nghỉ lễ 2.9, kỳ nghỉ lễ tiếp theo rơi vào thứ mấy? - Thanh Niên",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOEw1Ykc3aFFvMVhLMWNpcG1jbjJwRi14ZHVxYjU2VmVsLTM3ZVptNmQ0VjVDOHg2QzFYVTg0X01VcTFFMkFwdTdrYmpmSTBhLUh5WktNMEJiRzlUTlFnVzlSa29YZWtVVEZTenBaQnhSMHQ4TGNzd2psblpqQ0daUkNQTWlCT1NadzEzem5RaUZUTzBLeXJ0dXhKYw?oc=5",
+      "pubDate": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "source": "Thanh Niên",
+      "sourceUrl": "https://thanhnien.vn"
+    },
+    {
+      "title": "Bộ Nội vụ đề xuất sửa quy định NGHỈ LỄ, TẾT hằng năm - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVoyU2dMUmhybEFQNjlseVdKSzlyNS1uNTYzYXZNc01mNUlpSmJ0dlhqUHZraGpLNmNRRjhhTEZSdmYwalRrdTBfYm1RUWw4bW5MWTlCNzZxZXBIZTBEVmJ4RW1IUUp4YnpJLXhaTVZhQ3FLQXRFclJhNl80MlNzX0dia1Q2eVBSVmIyU0MzcWNaS3B2SmJ5SGU3bVhHZFF6SkpfRnBVMzFYQXZhT0VBYkltZVV5WXZnOUdBSFNrNA?oc=5",
+      "pubDate": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Đề xuất thêm 1 ngày nghỉ lễ hưởng nguyên lương vào Bộ luật Lao động - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTVNN2QtLWFYamRoYVc4bDFMU2lueVc2b2U0ZV81bkg3c1hHRHZXY1I2OXRpTUZuaHo0QWRCLTctUXJUN2JaYllVdGxnN3FZa2Q3ZTE0X3dXSEVtR0Q1aHZoY21HdEUxbFdOTGJneDFreU00bnV0dkJvdFZpekRaNDdCaVdLX0ozX19sNEIyUzdWOHVDVWNhYXdTVk0yQ2dqbTB4STFNRzkxQQ?oc=5",
+      "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+      "source": "Laodong.vn",
+      "sourceUrl": "https://laodong.vn"
+    },
+    {
+      "title": "Đề xuất bổ sung 'Ngày Văn hóa Việt Nam - 24/11' vào các ngày nghỉ lễ trong Bộ luật Lao động - baochinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9IbDV4VDAwYUM4a3puTjkySU1KUVRLM2V3bmdLempjMWI3ZnBOOGVFVWMzT19HSzNnSVZadDRPTjBpekdFYVVQTGVYbDJjRTdHak5rOGVWNHRiUEZMckVvcmc3UU9IcUFHN1NuaXFCaG9DVGVJX04zUmlXcW1zaVUtQVZFZ0xJN180aUFnRUlZZDZyeEM0cFZTeXZzdm9lel9Pb2c4dEhnS0thbWRNRkVlVjRyc1d2SWgxcDBDRDFBdXJFV0E4MzZHQ3hTZw?oc=5",
+      "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+      "source": "baochinhphu.vn",
+      "sourceUrl": "https://baochinhphu.vn"
+    },
+    {
+      "title": "Bộ Nội vụ đề xuất thêm 1 ngày nghỉ lễ hưởng nguyên lương - Thanh Niên",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZi1jTTYtSWNVbWhfQkxFVGJpcWhMWGk1R3hrRmY0TXlqMmFfdzBCRTZiNGlFVXJSc3FsdXNoeUtfc0RfOHpWX3M2dDhOY3pNdWl2WF90T3VHQ1VqbnE5NmgtZms4SW1LZHpWVUZKRWlzVTN4bnNMcUlpaDltSEE2Rm03WHNuSHBPc3hrX05ZdVMzd01CZkQ2MVBEbTUtZW5FY2c?oc=5",
+      "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+      "source": "Thanh Niên",
+      "sourceUrl": "https://thanhnien.vn"
+    },
+    {
+      "title": "Kiến nghị bổ sung 2 ngày NGHỈ LỄ dịp QUỐC KHÁNH; giảm giờ làm việc xuống còn 40 đến 44 giờ/tuần - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGRyYndmNTktSE1SbDRISC1SaHNhZXlpZEJWTW1zdlVCTVhEYWpTb3FLd3V0a3lMWU9JNkJNVEZ6MzNOenpLNUNfQkI2R2tNb1JaZXBSbmZJa1drTFJhSTE1SlNvV2dkRTZMVDdJT0ZJQ0owcEMwb1ZPck4tTFlPS3ZHWndxam10V2ZvVTFvc3p1alhHTTk5QkdpWmZoSEJEWF9qQkZpNXdGcnYzeml0SHFQa3g1NDAwWkE0SnJtakhlczFLc1BWV2dxZWJtTzRlRXlOd05TNzdWQlVVRXZFRmIzek9DNHlPcGN2ZzZRcjc?oc=5",
+      "pubDate": "Mon, 08 Jun 2026 07:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Chính thức: Quốc khánh năm nay, người lao động được nghỉ lễ 5 ngày - CafeF",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONTBqaS1hTExhOW4tamVSNmJKN1FCdWhucmZiNmJFemxwN2NaQ0MxQWF1WGltcFpNNWN6cmFVd081M0lSbkc4RU4ySG9EQWo4MGRGM1A5RkVXWGxXWXhvLVFibjNFY0l6Z2VHcmRUX2duN2MzWVJ0ajRCa2NZcmVHeTBaY191MzFFbTFKdE1KSi15UHZ4aV9nZWZNLU80elY0am9memJrdw?oc=5",
+      "pubDate": "Sun, 07 Jun 2026 07:00:00 GMT",
+      "source": "CafeF",
+      "sourceUrl": "https://cafef.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ của Việt Nam ở mức nào trong châu Á? - Báo Dân trí",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZFQwdV8yVEtGVTh5T21TTWgzVHhzamlXYjFReFVhZjZiQnNlREhITFlkeWIyNFRTdXp5d3JDcjZkaVU4YXRtZXU4UEhqYU95c3ZkeEFVa0x3QVM0bHBCajZpY0dmQWFxNy0waGNhY3BSRWFNVEVmallTZmlWajZmWXhwLWJGa1h3VHBtLXFQcXotTlY0RF9TdzJya3JTWEluOXY4QUFGeFVkRWVEY1A4?oc=5",
+      "pubDate": "Sat, 06 Jun 2026 07:00:00 GMT",
+      "source": "Báo Dân trí",
+      "sourceUrl": "https://dantri.com.vn"
+    },
+    {
+      "title": "Bộ Nội vụ thông tin NGHỈ LỄ Giỗ Tổ Hùng Vương và 30/4-1/5/2026 - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd0FocmlaU3hlUGRtMmVXa2Y4dFZ4djFOSkZTd0k3amtfdF9IdHFvY19FcE80R2xGeVpNZDN1QVAySEhrY056UTBkOTJ6Y2l0TGNxSmdqdTB5RU5sVzU3M2lRb2tBeHB5emdxUGpjTXA5QkFIRDlvWVQ1Yl9vNE02QkJ2NHg1bUk5RVdMRklxek9tTlM2TWM4MF9UR1F3bHJhZUdqRkppWW1aMXhjWUduUjJkYkw3X3V3VVZicEpmVUdMSE9pNFNQUWEwaHo?oc=5",
+      "pubDate": "Tue, 05 May 2026 07:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "LỊCH NGHỈ LỄ 30/4-1/5, NGHỈ LỄ QUỐC KHÁNH 2026 - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeU5wMXhnb2h1T1RMc3VWU0ZMZU96eFBxT29oOXNQdEF0S24wLXBETGdfR2VmdTNLTy1DYXRhbnFLOVJDMVNKNHJ0Mng1TjRPS1pyU1RTSDlFT3A2OXpfX3BtUkVaVjU4Y3RyZEJ1ZGp1TVVFTHpuNS1xbXpKdHdOMlczc09kb1dHRzN4ZmhFLU9MTXdyZ0pjcEo0UF9UdTNWbXZqcEFjUEdkV296TVZGUnREby1zTEFoZ1owV2NDa0U?oc=5",
+      "pubDate": "Sat, 02 May 2026 07:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Các ngày nghỉ lễ còn lại trong năm 2026 - Tuổi Trẻ",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2tKcDUzRS1TYXNvQmw1bkdqUld4NEZNT2xGU1ZXZS10WUgxWGRZa2hMejFCZHZHaWFsZ1oxVkpjN1diRXdLUUctT1h2eF8zOG04ay1GN1ZGSFlZNVVHT0pmc0RROWlzY045VTVRVVprWGVIWnkzY1RjMkV2bElCWmxScngxNmc?oc=5",
+      "pubDate": "Mon, 04 May 2026 07:00:00 GMT",
+      "source": "Tuổi Trẻ",
+      "sourceUrl": "https://tuoitre.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ Giỗ Tổ Hùng Vương 2026 và 30.4-1.5 chính xác - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSUZsQTZPa3A0U1hwNVhNX3d1UnNtU0N4T0NxRmVYN1F6MGwwNk1XX2FTNVBxWmFpZllYUkxXRUtER0dvS3FScFNEYlNwTFpzRlMyb3hKdHJlTzZkOWlXRUVvUlpYS0tnV0YyRTRqaVNJcGhtYm4weUd1SFNveTQtaGhZR29qckR2dXBZTHRESUdhWGg1NzdwengzUzROSnhwdHN0VTZTZXA?oc=5",
+      "pubDate": "Sat, 18 Apr 2026 07:00:00 GMT",
+      "source": "Laodong.vn",
+      "sourceUrl": "https://laodong.vn"
+    },
+    {
+      "title": "Chi tiết lịch nghỉ 5 ngày dịp 2/9 và ngày lễ mới 24/11 - Báo Bắc Ninh",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ18zRzVJdjRoZHVab2thenNNMWRRWGRkU2l6QUVyR3JvOHpRVFpmeWxKVHp0WkQ5VmZmU3YwTVNFV0lOR3g2cmdoSktMclI4dk5USWVhTl9jVUhiVVlyaFZxZ0RYV01YUTAyeE53UnVXNzFqeWNOVFNNdFZLMGV3aUVPUFBYQkhfMlRWeGlsdEtmYnJmc1c5NFpGcw?oc=5",
+      "pubDate": "Wed, 06 May 2026 02:42:47 GMT",
+      "source": "Báo Bắc Ninh",
+      "sourceUrl": "https://baobacninhtv.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ Giỗ Tổ Hùng Vương, 30/4 - 1/5, Quốc khánh 2/9 năm 2026 - Báo Cao Bằng điện tử",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeHVILUo0cGZvdTVJaGpDdEwwMlFsOWFKSC1pY0dKb3NHbHVBdkRiUlkwMGNRTUZ0SVRpLXg5SnF1THZzNzh4UjVPZjlhb0xLZ3hNZ2hsaWNiOU9pRTg2QVgzbEQ5bWJ2N1loRlk2Wk5lVWNjZnlvaVg1bkpOVFpSWkIxdUE3YzZ0cU9wcFktUVBUWm13eWZUaWktZlMtaFU?oc=5",
+      "pubDate": "Wed, 15 Apr 2026 07:00:00 GMT",
+      "source": "Báo Cao Bằng điện tử",
+      "sourceUrl": "https://baocaobang.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ Giỗ Tổ Hùng Vương 2026 và 30.4 - 1.5 chính thức - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRHplMlBUam1MS3dGdzlzUmhmVTJ5V1lvS3JDVXAtVlBqV2dPMG93dXlsMTZxbjdTYmVTZkhWMnp3Y2IzNVVxdjdjWE9XSDBlaF9GQ1hRai1NOGVWN3RaSGZIZGZoQXFWcVc3ZnYyTDNybE9KOFN1elAwV21zN2tyZGlMOUxyalNlU29CSkRzMkxLQ1BxbTcwaXpXTHFQbGdLTFMxUFhQcw?oc=5",
+      "pubDate": "Wed, 22 Apr 2026 07:00:00 GMT",
+      "source": "Laodong.vn",
+      "sourceUrl": "https://laodong.vn"
+    },
+    {
+      "title": "Kiến nghị HOÁN ĐỔI NGÀY NGHỈ LỄ - xaydungchinhsach.chinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmROWXJoNTF2SmZBU3pQUnhfQVpyQzhuWUJ4bk90NVM5amw2NmtodzlaYTJGaUl5VFZFelB3d1FObHVxNWRHVC00ZjNDUzJpZ0JYamVSV1BEN0p5cV9PekJxTVFCTUdxOU9Pa2Vud0lKQldlRTl2UEpESVNtb1NfZUNOUHZibUROOVh0U2o0OFJkbzFjSGc?oc=5",
+      "pubDate": "Fri, 10 Apr 2026 07:00:00 GMT",
+      "source": "xaydungchinhsach.chinhphu.vn",
+      "sourceUrl": "https://xaydungchinhsach.chinhphu.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ 30.4-1.5 và các ngày nghỉ trong năm 2026 - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUJ1ZTZmSWVOSTE3OVZkZ2I5TGZaSHZsaVFBOHk0R2F0X3NBNUFGMHFwbHhNVnBaUzJmZ3lOa25vVHcwQVJQLVA1ZUpDZVlRRzlybXNTXzZkT3hSYzI2dnBOQWR5TW5RSDhXdThMcGw2U01Ebm5IUzNEazgtNGhfb0VWeHZjSHpGV2JJWVR2MlZPOVQ5aVh6SWR5cG9OSWlEdkdv?oc=5",
+      "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "source": "Laodong.vn",
+      "sourceUrl": "https://laodong.vn"
+    },
+    {
+      "title": "Bộ Nội vụ: Không có chủ trương hoán đổi để nghỉ 9 ngày dịp Giỗ Tổ, 30/4–1/5 - baochinhphu.vn",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1JjRUVERXg5M0IzLUFLY2UzaGxXdUg2SGJGYi1FYnZtRkd6dklUVGl4b3Y5ci1PLXJaVV91bDdDQ3dPcjc1VW1kN1AwUFVRN0tjN1YzT3dneDhxSkFuVTJRMzZLdzB4NVB3RFRsNm9QY204Qm9JcnJ2cnVjcDBYbE9pOFpsUnVPbVdBaENDRHVsTktTSFhMNHB0ZTJjNFgxdzVrc2VZaEdqRG45REREWktBWmVjQ3R6OVE?oc=5",
+      "pubDate": "Fri, 03 Apr 2026 07:00:00 GMT",
+      "source": "baochinhphu.vn",
+      "sourceUrl": "https://baochinhphu.vn"
+    },
+    {
+      "title": "Lịch nghỉ dịp Quốc khánh 2/9 năm nay kéo dài 5 ngày - Báo Bắc Ninh",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFIyd1doR01MOHU2bnBLdXdlVzd3S2R1eWo2TW9meVVtYklVVEgwaF9pc041blJGTHpKYndzLUU1ZFFlTkdtQUVERlY1NGxpNHYzTWNUMnBqYl9ObkpOeThfdXp0YVM4NUd3Q1NEVDB4eEZqNUxsUW5WeTNFOWI5bU5aVW5WQVlkRWRBbDdFV1ljS3UxSkZJ?oc=5",
+      "pubDate": "Sat, 02 May 2026 00:29:30 GMT",
+      "source": "Báo Bắc Ninh",
+      "sourceUrl": "https://baobacninhtv.vn"
+    },
+    {
+      "title": "Lịch nghỉ lễ Giỗ Tổ Hùng Vương và 30.4 - 1.5: Có thể kéo dài 9 ngày, vì sao? - Laodong.vn",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQUtJVWV3aWVnM3RMb1JnNnRHTl9IMnV2SFhrWVBRUHU5ME90eUppbnpCMkxOM3JGOVJoSzlQNm8ycHZ0elBPay1hdnhqazhGR0Z6M0t0ZXlJY01JcTFUaDNoaTBhS1ZyMkQ0RUZtZWV2d1dPaFRScTBwNVQyME5VcHNyOGJIVFI2Tmd4UDRUUHd3bWVwWlhqOVlTUTgzdHFmMDllTjBoLVBZWm8?oc=5",
+      "pubDate": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "source": "Laodong.vn",
+      "sourceUrl": "https://laodong.vn"
+    },
+    {
+      "title": "Việt Nam sẽ có thêm 1 ngày nghỉ lễ - pbgdpl.hanoi.gov.vn",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORk1LTnplVWlJb3NVOGRpejd4cXA0QnhqZE5id01ueVQ0cGN2SEc1UE4zOHFZV0gwNlJoN1Q5ajBDRXVnUmRwQ2ozd3NNTTV1T1VPaktIU3ZTS2tuV1ljdFVnTjNLdVFxWFdvRjk2Mi1XY2xyMFRQUVQ4YlFUdUlBaFgzVjVNR0g3c0xvVHpLWDc2SjJ1c2UwOEpFbWlCRmh4cWs2OUpMUFpqekhYMTRja283MkI3YnRRd2JWa2JfUi02Rnl2QzVyVUpLNGtXWDJqR25vWUh0QjZ5MzI1QzJieW9xeWNkSjEzalZtaHFPY0xRUQ?oc=5",
+      "pubDate": "Thu, 26 Feb 2026 08:00:00 GMT",
+      "source": "pbgdpl.hanoi.gov.vn",
+      "sourceUrl": "https://pbgdpl.hanoi.gov.vn"
     }
   ]
 }
